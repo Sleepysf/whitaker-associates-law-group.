@@ -1,0 +1,1018 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101a2b">
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem("wa_theme_v2")||"light";}catch(_e){document.documentElement.dataset.theme="light";}</script>
+  <meta name="description" content="Whitaker & Associates Law Group — Southern FivePD roleplay legal services portal.">
+  <title>Whitaker & Associates Law Group</title>
+  <style>
+    :root{
+      --navy:#101a2b;--navy-2:#17253b;--navy-3:#21334d;--gold:#c9a96b;--gold-light:#ead8b4;
+      --paper:#f6f4ef;--white:#fff;--ink:#202a37;--muted:#687486;--line:#e5e2da;
+      --green:#2d765b;--red:#a84a4a;--amber:#a8752b;--shadow:0 18px 55px rgba(15,27,45,.10);
+      --radius:18px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.55}
+    button,input,select,textarea{font:inherit}
+    button{cursor:pointer}
+    a{color:inherit}
+    .topline{height:4px;background:linear-gradient(90deg,var(--gold),#f0dfbd,var(--gold))}
+    .site-header{background:var(--navy);color:#fff;position:sticky;top:0;z-index:20;border-bottom:1px solid rgba(255,255,255,.09)}
+    .nav-wrap{max-width:1180px;margin:auto;padding:15px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:13px;text-decoration:none;min-width:0}
+    .brand-mark{width:44px;height:44px;border:1px solid rgba(201,169,107,.75);border-radius:12px;display:grid;place-items:center;color:var(--gold-light);font-family:Georgia,serif;font-size:21px;flex:none}
+    .brand-name{font-family:Georgia,"Times New Roman",serif;font-size:17px;letter-spacing:.02em;line-height:1.2}
+    .brand-sub{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:#b8c1cf;margin-top:4px}
+    .nav-links{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+    .nav-links a,.nav-links button{background:transparent;border:0;color:#d7deea;text-decoration:none;padding:9px 12px;border-radius:9px;font-size:13px}
+    .nav-links a:hover,.nav-links button:hover{background:rgba(255,255,255,.08);color:#fff}
+    .nav-links .nav-cta{background:var(--gold);color:var(--navy);font-weight:750;padding:10px 15px}
+    .nav-links .nav-cta:hover{background:#dfc28d;color:var(--navy)}
+    .container{width:min(1120px,calc(100% - 40px));margin:auto}
+    .hero{background:var(--navy);color:#fff;position:relative;overflow:hidden;padding:76px 0 80px}
+    .hero:before,.hero:after{content:"";position:absolute;border:1px solid rgba(201,169,107,.17);border-radius:50%;pointer-events:none}
+    .hero:before{width:560px;height:560px;right:-150px;top:-270px}
+    .hero:after{width:380px;height:380px;right:-60px;top:-180px}
+    .hero-grid{display:grid;grid-template-columns:1.35fr .65fr;align-items:center;gap:50px;position:relative;z-index:1}
+    .eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:.22em;color:var(--gold-light);font-weight:750;display:flex;align-items:center;gap:10px}
+    .eyebrow:before{content:"";width:30px;height:1px;background:var(--gold)}
+    h1,h2,h3,p{margin-top:0}
+    h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(38px,5vw,62px);line-height:1.07;font-weight:500;letter-spacing:-.025em;margin:20px 0}
+    h1 span{color:var(--gold-light);font-style:italic}
+    .hero-copy{max-width:640px;color:#c5cedb;font-size:16px;line-height:1.8;margin-bottom:28px}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+    .hero-metrics{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+    .hero-metric{min-width:150px;padding:12px 16px;border:1px solid rgba(234,216,180,.22);border-radius:12px;background:rgba(255,255,255,.045)}
+    .hero-metric strong{display:block;font-family:Georgia,serif;font-size:27px;color:var(--gold-light);font-weight:500;line-height:1.1}
+    .hero-metric span{display:block;color:#bdc7d5;font-size:10px;text-transform:uppercase;letter-spacing:.12em;margin-top:5px}
+    .announcement-list{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}
+    .announcement-card{background:#fff;border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:13px;padding:17px 19px}
+    .announcement-card h3{font-family:Georgia,serif;color:var(--navy);font-weight:500;font-size:19px;margin:0 0 5px}
+    .announcement-card p{font-size:13px;color:#657184;white-space:pre-wrap;margin:0 0 9px}
+    .announcement-meta{font-size:10px;color:#929aa6;text-transform:uppercase;letter-spacing:.08em}
+    .notification-list{display:grid;gap:9px}
+    .notification-item{padding:12px 14px;border:1px solid var(--line);border-radius:11px;background:#fff}
+    .notification-item strong{font-size:13px;color:var(--navy)}
+    .notification-item p{font-size:12px;color:var(--muted);margin:4px 0}
+    .notification-item small{font-size:10px;color:#929aa6}
+    .button{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid transparent;border-radius:10px;padding:12px 17px;font-weight:750;font-size:13px;text-decoration:none;transition:.18s ease}
+    .button-primary{background:var(--gold);color:var(--navy)}
+    .button-primary:hover{background:#dfc28d;transform:translateY(-1px)}
+    .button-outline{border-color:rgba(255,255,255,.28);color:#fff;background:transparent}
+    .button-outline:hover{background:rgba(255,255,255,.08)}
+    .button-dark{background:var(--navy);color:#fff}
+    .button-dark:hover{background:var(--navy-3)}
+    .button-light{background:#fff;color:var(--navy);border-color:var(--line)}
+    .button-light:hover{border-color:#c5b18a}
+    .button-danger{background:#fff4f2;color:var(--red);border-color:#f1d7d2}
+    .button-small{padding:8px 11px;font-size:12px;border-radius:8px}
+    .hero-seal{width:min(270px,100%);aspect-ratio:1;margin:auto;border-radius:50%;border:1px solid rgba(201,169,107,.45);display:grid;place-items:center;position:relative}
+    .hero-seal:before{content:"";position:absolute;inset:13px;border:1px solid rgba(201,169,107,.32);border-radius:50%}
+    .seal-inner{text-align:center;color:var(--gold-light);font-family:Georgia,serif;position:relative}
+    .seal-symbol{font-size:72px;line-height:1}
+    .seal-caption{font-size:10px;text-transform:uppercase;letter-spacing:.2em;margin-top:10px}
+    .trust-strip{background:#fff;border-bottom:1px solid var(--line)}
+    .trust-items{display:grid;grid-template-columns:repeat(3,1fr);padding:18px 0;gap:16px}
+    .trust-item{display:flex;align-items:center;justify-content:center;gap:10px;color:#5d6877;font-size:12px;font-weight:650;text-align:center}
+    .trust-icon{width:30px;height:30px;border-radius:9px;background:#f4eee2;color:#9a783e;display:grid;place-items:center;font-size:15px}
+    section{padding:74px 0}
+    .section-head{max-width:650px;margin-bottom:30px}
+    .section-kicker{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#9a783e;font-weight:800;margin-bottom:10px}
+    h2{font-family:Georgia,"Times New Roman",serif;font-size:clamp(30px,3vw,40px);font-weight:500;line-height:1.16;color:var(--navy);margin-bottom:12px}
+    .section-intro{color:var(--muted);margin:0;max-width:660px}
+    .practice-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .practice-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;min-height:185px;box-shadow:0 5px 18px rgba(20,35,55,.025)}
+    .practice-icon{height:40px;width:40px;border-radius:12px;display:grid;place-items:center;background:#f5efe3;color:#96753e;font-size:19px;margin-bottom:18px}
+    .practice-card h3{font-family:Georgia,serif;font-size:20px;font-weight:500;color:var(--navy);margin-bottom:8px}
+    .practice-card p{font-size:13px;color:var(--muted);margin:0}
+    .portal-section{background:#eeece6}
+    .portal-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+    .panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:25px;box-shadow:var(--shadow)}
+    .panel h3{font-family:Georgia,serif;font-weight:500;font-size:23px;color:var(--navy);margin-bottom:6px}
+    .panel-desc{color:var(--muted);font-size:13px;margin-bottom:20px}
+    .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    .field{display:flex;flex-direction:column;gap:6px;margin-bottom:14px;min-width:0}
+    .field.full{grid-column:1/-1}
+    label{font-size:12px;font-weight:750;color:#455164}
+    input,select,textarea{width:100%;border:1px solid #dcdfe4;border-radius:9px;background:#fff;padding:11px 12px;color:var(--ink);outline:none;min-width:0;font-size:13px}
+    textarea{min-height:105px;resize:vertical}
+    input:focus,select:focus,textarea:focus{border-color:#b38d4d;box-shadow:0 0 0 3px rgba(201,169,107,.16)}
+    .help{font-size:11px;color:#8490a0;margin-top:-2px}
+    .form-actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:4px}
+    .notice{padding:12px 14px;background:#f7f4ed;border-left:3px solid var(--gold);color:#677181;font-size:12px;border-radius:0 8px 8px 0;margin:14px 0}
+    .divider{height:1px;background:var(--line);margin:20px 0}
+    .link-button{border:0;background:none;color:#8b6b34;text-decoration:underline;text-underline-offset:3px;font-weight:700;font-size:12px;padding:4px}
+    .dashboard{padding:40px 0 70px;min-height:55vh}
+    .dashboard-head{display:flex;justify-content:space-between;gap:18px;align-items:flex-start;margin-bottom:24px}
+    .dashboard-head h2{margin-bottom:5px}
+    .muted{color:var(--muted)}
+    .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin-bottom:22px}
+    #adminDashboard .stats{grid-template-columns:repeat(5,1fr)}
+    .stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:17px}
+    .stat strong{display:block;font-size:25px;color:var(--navy);font-family:Georgia,serif;font-weight:500}
+    .stat span{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+    .dash-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:18px;align-items:start}
+    .dash-panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:21px;margin-bottom:18px}
+    .dash-panel h3{font-family:Georgia,serif;font-weight:500;color:var(--navy);font-size:21px;margin-bottom:15px}
+    .case-list{display:grid;gap:10px}
+    .case-item{border:1px solid var(--line);border-radius:12px;padding:15px;display:flex;justify-content:space-between;gap:12px;align-items:center}
+    .case-item h4{margin:0 0 3px;color:var(--navy);font-size:14px}
+    .case-meta{font-size:11px;color:var(--muted)}
+    .pill{display:inline-flex;align-items:center;border-radius:99px;padding:4px 8px;font-size:10px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;background:#edf0f4;color:#576274;white-space:nowrap}
+    .pill.approved,.pill.open,.pill.confirmed{background:#e7f3ed;color:var(--green)}
+    .pill.pending{background:#f8f0df;color:var(--amber)}
+    .pill.rejected,.pill.closed{background:#f8e9e7;color:var(--red)}
+    .empty{border:1px dashed #d7d9dc;border-radius:12px;padding:24px;text-align:center;color:#8490a0;font-size:13px}
+    .admin-table-wrap{overflow:auto;border:1px solid var(--line);border-radius:12px}
+    table{border-collapse:collapse;width:100%;min-width:620px;font-size:12px}
+    th,td{text-align:left;padding:12px;border-bottom:1px solid var(--line);vertical-align:top}
+    th{background:#f7f6f2;color:#647083;font-size:10px;text-transform:uppercase;letter-spacing:.09em}
+    tr:last-child td{border-bottom:0}
+    .table-actions{display:flex;gap:6px;flex-wrap:wrap}
+    .admin-tabs{display:flex;gap:7px;flex-wrap:wrap;margin:0 0 17px}
+    .tab-button{border:1px solid var(--line);background:#fff;padding:9px 13px;border-radius:9px;color:#536073;font-size:12px;font-weight:750}
+    .tab-button.active{background:var(--navy);color:#fff;border-color:var(--navy)}
+    .lawyer-list{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+    .lawyer-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px}
+    .lawyer-avatar{width:38px;height:38px;border-radius:50%;background:#f2ebdd;color:#94733b;display:grid;place-items:center;font-family:Georgia,serif;font-size:18px;margin-bottom:12px}
+    .lawyer-card h3{font-size:15px;margin:0 0 3px;color:var(--navy)}
+    .lawyer-card p{font-size:12px;color:var(--muted);margin:0}
+    .lawyer-card .lawyer-description{margin-top:10px;line-height:1.6}
+    .cta-band{background:var(--navy);color:#fff;padding:45px 0}
+    .cta-inner{display:flex;align-items:center;justify-content:space-between;gap:25px}
+    .cta-band h2{color:#fff;font-size:30px;margin:0 0 7px}
+    .cta-band p{color:#bdc7d5;margin:0;font-size:13px}
+    footer{background:#0b1422;color:#9ca8b8;padding:28px 0;font-size:11px}
+    .footer-inner{display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}
+    .footer-brand{color:#fff;font-family:Georgia,serif;font-size:15px}
+    .footer-links{display:flex;gap:17px;flex-wrap:wrap}
+    .footer-links a{color:#c3ccd8;text-decoration:none}
+    .footer-links a:hover{color:var(--gold-light)}
+    .hidden{display:none!important}
+    .modal-backdrop{position:fixed;inset:0;background:rgba(7,14,24,.67);z-index:50;display:grid;place-items:center;padding:20px}
+    .modal{width:min(560px,100%);max-height:90vh;overflow:auto;background:#fff;border-radius:18px;padding:25px;box-shadow:0 25px 80px rgba(0,0,0,.3)}
+    .modal h3{font-family:Georgia,serif;color:var(--navy);font-weight:500;font-size:25px;margin-bottom:5px}
+    .modal-top{display:flex;justify-content:space-between;gap:15px;align-items:flex-start}
+    .close-button{border:0;background:#f1f2f4;border-radius:8px;width:32px;height:32px;font-size:18px;color:#596577}
+    .toast{position:fixed;bottom:20px;right:20px;background:var(--navy);color:#fff;padding:13px 17px;border-radius:11px;box-shadow:var(--shadow);z-index:100;max-width:min(380px,calc(100% - 40px));font-size:13px}
+    .smallprint{font-size:10px;color:#8993a0;margin-top:14px;line-height:1.5}
+
+    /* Workspace navigation, depth, and motion */
+    .workspace-layout{display:grid;grid-template-columns:218px minmax(0,1fr);gap:22px;align-items:start}
+    .workspace-main{min-width:0;animation:workspaceIn .48s cubic-bezier(.2,.75,.25,1) both}
+    .workspace-sidebar{position:sticky;top:94px;display:grid;gap:7px;padding:14px;background:linear-gradient(155deg,#fff 0%,#f8f6f0 100%);border:1px solid #e8e1d4;border-radius:17px;box-shadow:0 12px 32px rgba(16,26,43,.08);align-self:start}
+    .sidebar-heading{padding:5px 9px 10px;color:#9a783e;text-transform:uppercase;letter-spacing:.16em;font-size:10px;font-weight:850}
+    .sidebar-button{display:flex;align-items:center;gap:11px;width:100%;border:1px solid transparent;background:transparent;color:#596577;text-align:left;padding:11px 12px;border-radius:10px;font-size:12px;font-weight:750;transition:transform .2s ease,background .2s ease,color .2s ease,box-shadow .2s ease}
+    .sidebar-button:hover{background:#f3eee4;color:var(--navy);transform:translateX(3px)}
+    .sidebar-button.active{background:linear-gradient(110deg,#17253b,#243955);color:#fff;box-shadow:0 7px 17px rgba(16,26,43,.17)}
+    .sidebar-button.active .sidebar-icon{color:var(--gold-light)}
+    .sidebar-icon{width:20px;display:inline-grid;place-items:center;color:#a18148;font-size:17px;flex:none}
+    .sidebar-note{border-top:1px solid #e8e1d4;margin-top:7px;padding:13px 8px 4px;color:#647083;font-size:11px;line-height:1.6}
+    .sidebar-note small{color:#8b95a3;font-size:10px}
+    .status-dot{display:inline-block;width:7px;height:7px;margin-right:6px;border-radius:50%;background:#3c9974;box-shadow:0 0 0 4px rgba(60,153,116,.12)}
+    .admin-tabs{display:grid;gap:7px;margin:0}
+    .profile-photo{width:58px;height:58px;border-radius:16px;object-fit:cover;background:#f2ebdd;border:1px solid #e7dcc6;display:grid;place-items:center;color:#92713b;font-family:Georgia,serif;font-size:22px;overflow:hidden}
+    .lawyer-profile-top{display:flex;gap:12px;align-items:center;margin-bottom:12px}
+    .lawyer-kpis{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}
+    .lawyer-kpi{background:#f7f5ef;border:1px solid #eee8dc;border-radius:8px;padding:6px 8px;font-size:10px;color:#687486}
+    .lawyer-kpi strong{color:#17253b;font-size:12px;display:block}
+    .status-select{border:1px solid #ded8ca;border-radius:8px;padding:7px 9px;background:#fff;color:#455164;font-size:11px;font-weight:700}
+    .activity-list,.calendar-list,.message-list{display:grid;gap:10px}
+    .activity-item{border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:11px;background:#fff;padding:13px 15px}
+    .activity-item h4{margin:0 0 4px;color:var(--navy);font-size:13px}
+    .activity-item p{margin:0;color:#687486;font-size:12px;white-space:pre-wrap}
+    .activity-item small{display:block;margin-top:7px;color:#929aa6;font-size:10px;text-transform:uppercase;letter-spacing:.06em}
+    .calendar-card{border:1px solid var(--line);border-radius:12px;padding:14px;background:#fff;display:grid;grid-template-columns:78px minmax(0,1fr) auto;gap:13px;align-items:center}
+    .calendar-date{background:#f5f0e5;border-radius:10px;padding:9px;text-align:center;color:#92713b;font-size:10px;text-transform:uppercase;letter-spacing:.08em}
+    .calendar-date strong{display:block;font-family:Georgia,serif;font-size:22px;color:var(--navy);line-height:1.1}
+    .calendar-card h4{margin:0 0 4px;color:var(--navy);font-size:13px}
+    .calendar-card p{margin:0;color:#687486;font-size:11px}
+    .message-bubble{max-width:88%;border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:#faf9f6}
+    .message-bubble.mine{margin-left:auto;background:#f3eee4;border-color:#e7dcc6}
+    .message-bubble strong{font-size:11px;color:var(--navy)}
+    .message-bubble p{white-space:pre-wrap;margin:4px 0;font-size:12px;color:#4f5b6c}
+    .message-bubble small{font-size:9px;color:#929aa6}
+    .message-compose{display:grid;gap:9px;margin-top:13px}
+    .public-info-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
+    .public-log-header{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:15px}
+    .soft-label{font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:#9a783e;font-weight:800}
+    .avatar-fallback{width:58px;height:58px;border-radius:16px;background:#f2ebdd;border:1px solid #e7dcc6;color:#92713b;display:grid;place-items:center;font-family:Georgia,serif;font-size:23px}
+    @media(max-width:600px){.calendar-card{grid-template-columns:60px 1fr;}.calendar-card>.pill{grid-column:2}.public-info-grid{grid-template-columns:1fr}}
+    .admin-sidebar .tab-button{display:flex;align-items:center;gap:9px;width:100%;text-align:left;border:1px solid transparent;background:transparent;padding:11px 10px;border-radius:10px;color:#596577;transition:all .2s ease}
+    .admin-sidebar .tab-button:hover{background:#f3eee4;color:var(--navy);transform:translateX(3px)}
+    .admin-sidebar .tab-button.active{background:linear-gradient(110deg,#17253b,#243955);color:#fff;border-color:transparent;box-shadow:0 7px 17px rgba(16,26,43,.17)}
+    .admin-sidebar .tab-button.active .sidebar-icon{color:var(--gold-light)}
+    .workspace-main .stats{margin-bottom:18px}
+    .workspace-main .dash-panel{box-shadow:0 10px 28px rgba(16,26,43,.055);transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+    .workspace-main .dash-panel:hover{border-color:#d8c49e;box-shadow:0 16px 35px rgba(16,26,43,.09);transform:translateY(-2px)}
+    .stat{position:relative;overflow:hidden;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+    .stat:after{content:"";position:absolute;inset:auto -25px -45px auto;width:105px;height:105px;border-radius:50%;background:radial-gradient(circle,rgba(201,169,107,.17),transparent 68%);pointer-events:none}
+    .stat:hover{transform:translateY(-4px);border-color:#d8c49e;box-shadow:0 12px 25px rgba(16,26,43,.09)}
+    .practice-card,.lawyer-card,.announcement-card{transition:transform .24s ease,box-shadow .24s ease,border-color .24s ease}
+    .practice-card:hover,.lawyer-card:hover,.announcement-card:hover{transform:translateY(-5px);border-color:#d3bb8d;box-shadow:0 16px 32px rgba(16,26,43,.10)}
+    .button{transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+    .button:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(16,26,43,.12)}
+    .button:active{transform:translateY(0) scale(.98)}
+    .topline{background-size:200% 100%;animation:goldSweep 7s ease-in-out infinite}
+    .hero-seal{animation:sealFloat 6s ease-in-out infinite}
+    .hero-seal:before{animation:sealRotate 40s linear infinite}
+    .dashboard .stat,.dash-panel{animation:fadeUp .45s both}
+    .dashboard .stat:nth-child(2){animation-delay:.04s}.dashboard .stat:nth-child(3){animation-delay:.08s}.dashboard .stat:nth-child(4){animation-delay:.12s}.dashboard .stat:nth-child(5){animation-delay:.16s}
+    @keyframes fadeUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes workspaceIn{from{opacity:0;transform:translateX(9px)}to{opacity:1;transform:translateX(0)}}
+    @keyframes goldSweep{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+    @keyframes sealFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+    @keyframes sealRotate{to{transform:rotate(360deg)}}
+    @media(max-width:850px){.workspace-layout{grid-template-columns:1fr}.workspace-sidebar{position:static;display:flex;align-items:center;gap:6px;overflow-x:auto;white-space:nowrap;padding:9px}.sidebar-heading,.sidebar-note{display:none}.sidebar-button{width:auto;flex:0 0 auto;padding:10px 12px}.admin-sidebar .admin-tabs{display:flex;overflow-x:auto;white-space:nowrap}.admin-sidebar .tab-button{width:auto;flex:0 0 auto}.admin-sidebar .sidebar-icon{width:auto}}
+    @media(max-width:600px){.workspace-layout{gap:12px}.workspace-sidebar{border-radius:12px}.sidebar-button{font-size:11px;padding:9px 10px}.workspace-main .stats{margin-bottom:14px}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+    @media(max-width:850px){.hero-grid{grid-template-columns:1fr}.hero-seal{display:none}.practice-grid{grid-template-columns:repeat(2,1fr)}.portal-grid,.dash-grid{grid-template-columns:1fr}.lawyer-list{grid-template-columns:repeat(2,1fr)}.announcement-list{grid-template-columns:1fr}}
+    @media(max-width:600px){.nav-wrap{align-items:flex-start;flex-direction:column;padding:12px 18px}.nav-links{justify-content:flex-start;width:100%}.nav-links a,.nav-links button{padding:8px}.container{width:min(100% - 30px,1120px)}.hero{padding:55px 0 60px}.hero-copy{font-size:14px}.trust-items{grid-template-columns:1fr;gap:10px}.trust-item{justify-content:flex-start}.practice-grid,.lawyer-list{grid-template-columns:1fr}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}section{padding:55px 0}.panel{padding:19px}.stats{grid-template-columns:repeat(2,1fr)}#adminDashboard .stats{grid-template-columns:repeat(2,1fr)}.dashboard-head,.cta-inner{flex-direction:column;align-items:flex-start}.case-item{align-items:flex-start;flex-direction:column}.footer-inner{align-items:flex-start;flex-direction:column}}
+
+    .nav-links button{cursor:pointer}
+    .nav-links button:focus-visible,.nav-links a:focus-visible{outline:2px solid var(--gold-light);outline-offset:2px}
+    .verification-result{border:1px solid #d9e5dc;background:#f5faf6;border-radius:12px;padding:14px 16px}
+    .verification-result h3{margin:0 0 7px;color:var(--navy);font-family:Georgia,serif;font-size:19px}
+    .verification-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:10px}
+    .verification-cell{background:#fff;border:1px solid #e1e8e2;border-radius:9px;padding:9px 11px;font-size:12px}
+    .verification-cell span{display:block;color:#7b8792;font-size:9px;text-transform:uppercase;letter-spacing:.09em}
+    .verification-cell strong{display:block;color:#24334a;margin-top:3px}
+    @media(max-width:850px){.nav-links{gap:4px}.nav-links a,.nav-links button{padding:7px 8px;font-size:11px}}
+    @media(max-width:600px){.verification-grid{grid-template-columns:1fr}.hero-metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.hero-metric{min-width:0}}
+    /* Accessible dark theme. The light theme remains the default. */
+    html[data-theme="dark"] body{background:#0b1220;color:#e6edf5}
+    html[data-theme="dark"]{color-scheme:dark}
+    html[data-theme="dark"] .trust-strip{background:#111c2b;border-color:#29384c}
+    html[data-theme="dark"] .portal-section{background:#101b2a}
+    html[data-theme="dark"] .panel,
+    html[data-theme="dark"] .stat,
+    html[data-theme="dark"] .dash-panel,
+    html[data-theme="dark"] .lawyer-card,
+    html[data-theme="dark"] .announcement-card,
+    html[data-theme="dark"] .notification-item,
+    html[data-theme="dark"] .activity-item,
+    html[data-theme="dark"] .calendar-card,
+    html[data-theme="dark"] .modal,
+    html[data-theme="dark"] .verification-cell{background:#152236;border-color:#2b3c53;color:#e6edf5}
+    html[data-theme="dark"] .workspace-sidebar{background:linear-gradient(155deg,#17263b 0%,#111c2c 100%);border-color:#2b3c53}
+    html[data-theme="dark"] .workspace-sidebar .sidebar-button{color:#c0cada}
+    html[data-theme="dark"] .workspace-sidebar .sidebar-button:hover,
+    html[data-theme="dark"] .admin-sidebar .tab-button:hover{background:#263751;color:#fff}
+    html[data-theme="dark"] .workspace-sidebar .sidebar-note{border-color:#304159;color:#aab7c8}
+    html[data-theme="dark"] h2,
+    html[data-theme="dark"] .section-head h2,
+    html[data-theme="dark"] .panel h3,
+    html[data-theme="dark"] .dash-panel h3,
+    html[data-theme="dark"] .stat strong,
+    html[data-theme="dark"] .case-item h4,
+    html[data-theme="dark"] .lawyer-card h3,
+    html[data-theme="dark"] .announcement-card h3,
+    html[data-theme="dark"] .notification-item strong,
+    html[data-theme="dark"] .activity-item h4,
+    html[data-theme="dark"] .calendar-card h4,
+    html[data-theme="dark"] .calendar-date strong,
+    html[data-theme="dark"] .message-bubble strong,
+    html[data-theme="dark"] .modal h3,
+    html[data-theme="dark"] .verification-result h3{color:#e7edf6}
+    html[data-theme="dark"] .section-intro,
+    html[data-theme="dark"] .panel-desc,
+    html[data-theme="dark"] .muted,
+    html[data-theme="dark"] .case-meta,
+    html[data-theme="dark"] .lawyer-card p,
+    html[data-theme="dark"] .notification-item p,
+    html[data-theme="dark"] .activity-item p,
+    html[data-theme="dark"] .calendar-card p,
+    html[data-theme="dark"] .message-bubble p,
+    html[data-theme="dark"] .smallprint{color:#aab7c8}
+    html[data-theme="dark"] label{color:#cbd5e1}
+    html[data-theme="dark"] input,
+    html[data-theme="dark"] select,
+    html[data-theme="dark"] textarea,
+    html[data-theme="dark"] .status-select{background:#0d1828;border-color:#34465e;color:#e6edf5}
+    html[data-theme="dark"] input::placeholder,
+    html[data-theme="dark"] textarea::placeholder{color:#8291a5}
+    html[data-theme="dark"] .notice{background:#202c3d;color:#c0cada}
+    html[data-theme="dark"] .divider{background:#2b3c53}
+    html[data-theme="dark"] .case-item,
+    html[data-theme="dark"] .admin-table-wrap,
+    html[data-theme="dark"] .empty{border-color:#304159}
+    html[data-theme="dark"] th{background:#202e42;color:#c0cada}
+    html[data-theme="dark"] td{color:#d8e0eb}
+    html[data-theme="dark"] .tab-button{background:#152236;border-color:#34465e;color:#c0cada}
+    html[data-theme="dark"] .tab-button.active{background:#c9a96b;color:#101a2b;border-color:#c9a96b}
+    html[data-theme="dark"] .activity-item{border-left-color:#c9a96b}
+    html[data-theme="dark"] .calendar-date{background:#26354a;color:#e6d2a8}
+    html[data-theme="dark"] .message-bubble{background:#1c2a3e;border-color:#34465e}
+    html[data-theme="dark"] .message-bubble.mine{background:#2b3543;border-color:#8d744a}
+    html[data-theme="dark"] .button-light{background:#1c2a3e;color:#e6edf5;border-color:#3a4b61}
+    html[data-theme="dark"] .close-button{background:#26354a;color:#e6edf5}
+    html[data-theme="dark"] .verification-result{background:#152b27;border-color:#31584a}
+    html[data-theme="dark"] .verification-cell{background:#1a2a3d}
+    html[data-theme="dark"] .verification-cell span{color:#9eacbd}
+    html[data-theme="dark"] .verification-cell strong{color:#e6edf5}
+    html[data-theme="dark"] .lawyer-kpi{background:#202e42;border-color:#34465e;color:#bdc8d6}
+    html[data-theme="dark"] .lawyer-kpi strong{color:#f0dcb3}
+    html[data-theme="dark"] .empty{color:#aab7c8}
+    html[data-theme="dark"] .nav-links #themeToggle{border:1px solid rgba(234,216,180,.35);color:#f0dfbd}
+    html[data-theme="dark"] .nav-links #themeToggle:hover{background:rgba(255,255,255,.12)}
+    #themeToggle{white-space:nowrap}
+    @media(max-width:600px){#themeToggle{margin-left:2px}}
+
+    /* Theme consistency patch: every surface follows the selected theme. */
+    html[data-theme="dark"]{
+      color-scheme:dark;
+      --paper:#0b1220;--white:#152236;--ink:#e6edf5;--muted:#aab7c8;--line:#2b3c53;
+      --navy:#101a2b;--navy-2:#17253b;--navy-3:#263a56;--shadow:0 18px 55px rgba(0,0,0,.28);
+    }
+    html[data-theme="dark"] body{background:var(--paper);color:var(--ink)}
+    html[data-theme="dark"] .trust-strip,
+    html[data-theme="dark"] .practice-card,
+    html[data-theme="dark"] .panel,
+    html[data-theme="dark"] .stat,
+    html[data-theme="dark"] .dash-panel,
+    html[data-theme="dark"] .lawyer-card,
+    html[data-theme="dark"] .announcement-card,
+    html[data-theme="dark"] .notification-item,
+    html[data-theme="dark"] .activity-item,
+    html[data-theme="dark"] .calendar-card,
+    html[data-theme="dark"] .modal,
+    html[data-theme="dark"] .verification-cell,
+    html[data-theme="dark"] .admin-table-wrap,
+    html[data-theme="dark"] .case-item{background:#152236;border-color:#2b3c53;color:#e6edf5}
+    html[data-theme="dark"] .portal-section{background:#101b2a}
+    html[data-theme="dark"] #announcements,
+    html[data-theme="dark"] #public-information,
+    html[data-theme="dark"] #case-verification,
+    html[data-theme="dark"] #lawyers{background:#101b2a!important;border-color:#2b3c53!important}
+    html[data-theme="dark"] .practice-card h3,
+    html[data-theme="dark"] .panel h3,
+    html[data-theme="dark"] .dash-panel h3,
+    html[data-theme="dark"] .lawyer-card h3,
+    html[data-theme="dark"] .announcement-card h3,
+    html[data-theme="dark"] .notification-item strong,
+    html[data-theme="dark"] .activity-item h4,
+    html[data-theme="dark"] .calendar-card h4,
+    html[data-theme="dark"] .case-item h4,
+    html[data-theme="dark"] .verification-result h3{color:#e7edf6}
+    html[data-theme="dark"] .practice-card p,
+    html[data-theme="dark"] .announcement-card p,
+    html[data-theme="dark"] .notification-item p,
+    html[data-theme="dark"] .activity-item p,
+    html[data-theme="dark"] .calendar-card p,
+    html[data-theme="dark"] .trust-item,
+    html[data-theme="dark"] .section-intro,
+    html[data-theme="dark"] .panel-desc,
+    html[data-theme="dark"] .muted,
+    html[data-theme="dark"] .case-meta,
+    html[data-theme="dark"] .lawyer-card p,
+    html[data-theme="dark"] .smallprint{color:#aab7c8}
+    html[data-theme="dark"] label{color:#cbd5e1}
+    html[data-theme="dark"] input,
+    html[data-theme="dark"] select,
+    html[data-theme="dark"] textarea,
+    html[data-theme="dark"] .status-select{background:#0d1828;border-color:#34465e;color:#e6edf5}
+    html[data-theme="dark"] input::placeholder,
+    html[data-theme="dark"] textarea::placeholder{color:#8291a5}
+    html[data-theme="dark"] th{background:#202e42;color:#c0cada;border-color:#34465e}
+    html[data-theme="dark"] td{color:#d8e0eb;border-color:#34465e}
+    html[data-theme="dark"] .practice-icon,
+    html[data-theme="dark"] .trust-icon,
+    html[data-theme="dark"] .lawyer-avatar,
+    html[data-theme="dark"] .avatar-fallback{background:#26354a;color:#e6d2a8;border-color:#3b4c63}
+    html[data-theme="dark"] .notice{background:#202c3d;color:#c0cada;border-color:#c9a96b}
+    html[data-theme="dark"] .divider{background:#2b3c53}
+    html[data-theme="dark"] .tab-button{background:#152236;border-color:#34465e;color:#c0cada}
+    html[data-theme="dark"] .tab-button.active{background:#c9a96b;color:#101a2b;border-color:#c9a96b}
+    html[data-theme="dark"] .calendar-date{background:#26354a;color:#e6d2a8}
+    html[data-theme="dark"] .message-bubble{background:#1c2a3e;border-color:#34465e}
+    html[data-theme="dark"] .message-bubble.mine{background:#2b3543;border-color:#8d744a}
+    html[data-theme="dark"] .button-light{background:#1c2a3e;color:#e6edf5;border-color:#3a4b61}
+    html[data-theme="dark"] .close-button{background:#26354a;color:#e6edf5}
+    html[data-theme="dark"] .verification-result{background:#152b27;border-color:#31584a}
+    html[data-theme="dark"] .verification-cell span{color:#9eacbd}
+    html[data-theme="dark"] .verification-cell strong{color:#e6edf5}
+    html[data-theme="dark"] .lawyer-kpi{background:#202e42;border-color:#34465e;color:#bdc8d6}
+    html[data-theme="dark"] .lawyer-kpi strong{color:#f0dcb3}
+    html[data-theme="dark"] .empty{color:#aab7c8;border-color:#304159}
+    html[data-theme="dark"] .button-danger{background:#3a252a;border-color:#69434a;color:#ffc6c6}
+    html[data-theme="dark"] .link-button{color:#e2c58e}
+    html[data-theme="dark"] .modal-backdrop{background:rgba(2,8,18,.78)}
+    html[data-theme="dark"] .workspace-sidebar{background:linear-gradient(155deg,#17263b 0%,#111c2c 100%);border-color:#2b3c53}
+    html[data-theme="dark"] .workspace-sidebar .sidebar-button{color:#c0cada}
+    html[data-theme="dark"] .workspace-sidebar .sidebar-button:hover,
+    html[data-theme="dark"] .admin-sidebar .tab-button:hover{background:#263751;color:#fff}
+  </style>
+</head>
+<body>
+  <div class="topline"></div>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="#home" aria-label="Whitaker and Associates home">
+        <div class="brand-mark">W&amp;A</div>
+        <div><div class="brand-name">Whitaker &amp; Associates</div><div class="brand-sub">Law Group · Southern FivePD</div></div>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <button id="navHome" type="button">Home</button>
+        <button id="navMyPortal" type="button">My Portal</button>
+        <button id="navMyCases" type="button">My Cases</button>
+        <button id="navCourt" type="button">Court</button>
+        <a href="#lawyers" id="navLawyers">Lawyers</a>
+        <button id="navApply" type="button">Apply</button>
+        <button id="navMessages" type="button">Messages</button>
+        <button id="navNotifications" type="button">Notifications</button>
+        <a href="#public-information" id="navPublicLog">Public Log</a>
+        <button id="navVerification" type="button">Verify Case</button>
+        <button id="navAdmin" type="button">Admin</button>
+        <button id="themeToggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">🌙 Dark mode</button>
+        <a href="https://discord.gg/CbP6tdjSdp" target="_blank" rel="noopener noreferrer">Discord ↗</a>
+        <button id="navDashboard" class="hidden" type="button">Workspace</button>
+        <button id="navLogin" class="nav-cta" type="button">Sign In</button>
+        <button id="navLogout" class="hidden" type="button">Sign Out</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div id="publicSite">
+      <section class="hero" id="home">
+        <div class="container hero-grid">
+          <div>
+            <div class="eyebrow">Southern FivePD · Roleplay Legal Services</div>
+            <h1>Legal guidance.<br><span>Built on preparation.</span></h1>
+            <p class="hero-copy">A dedicated legal-services portal for the Southern FivePD community. Submit a case, request a court date, or apply to join our legal team — all in one organized place.</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#portal">Open Client Portal <span>→</span></a>
+              <a class="button button-outline" href="https://discord.gg/CbP6tdjSdp" target="_blank" rel="noopener noreferrer">Join our Discord ↗</a>
+            </div>
+            <div class="hero-metrics"><div class="hero-metric"><strong id="publicWinCount">0</strong><span>Total cases won</span></div><div class="hero-metric"><strong id="publicLawyerCount">0</strong><span>Approved lawyers</span></div><div class="hero-metric"><strong id="publicCaseCount">0</strong><span>Total cases filed</span></div><div class="hero-metric"><strong id="publicActiveClientCount">0</strong><span>Active clients</span></div></div>
+          </div>
+          <div class="hero-seal" aria-hidden="true"><div class="seal-inner"><div class="seal-symbol">§</div><div class="seal-caption">Integrity · Service · Advocacy</div></div></div>
+        </div>
+      </section>
+      <section id="announcements" style="padding:46px 0;background:#f8f7f3;border-bottom:1px solid var(--line)">
+        <div class="container"><div class="section-head" style="margin-bottom:18px"><div class="section-kicker">Community updates</div><h2 style="font-size:30px">Latest announcements</h2><p class="section-intro">Updates from the Whitaker &amp; Associates administration team.</p></div><div id="publicAnnouncements" class="announcement-list"><div class="empty" style="grid-column:1/-1">No announcements have been posted yet.</div></div></div>
+      </section>
+      <section id="public-information" style="padding:52px 0;background:#fff;border-bottom:1px solid var(--line)">
+        <div class="container">
+          <div class="section-head"><div class="section-kicker">Public information desk</div><h2>Public notices &amp; court calendar</h2><p class="section-intro">Basic public-facing roleplay information, public docket notices, and listed hearings. Private client messages and confidential case summaries are never displayed here.</p></div>
+          <div class="public-info-grid">
+            <div class="panel"><div class="public-log-header"><div><div class="soft-label">Community record</div><h3 style="margin:3px 0 0">Public activity log</h3></div><span class="pill">Public</span></div><div id="publicActivityLog" class="activity-list"><div class="empty">No public updates have been posted.</div></div></div>
+            <div class="panel"><div class="public-log-header"><div><div class="soft-label">Upcoming sessions</div><h3 style="margin:3px 0 0">Public court calendar</h3></div><span class="pill">Listed hearings</span></div><div id="publicCourtCalendar" class="calendar-list"><div class="empty">No public hearings are currently listed.</div></div></div>
+          </div>
+        </div>
+      </section>
+      <section id="case-verification" style="padding:48px 0;background:#f8f7f3;border-bottom:1px solid var(--line)">
+        <div class="container">
+          <div class="section-head"><div class="section-kicker">Public record lookup</div><h2>Digital case verification</h2><p class="section-intro">Enter a case reference to confirm its current roleplay record status. The public lookup intentionally does not show client names, private summaries, messages, or passwords.</p></div>
+          <div class="panel" style="max-width:650px">
+            <form id="verifyCaseForm"><div class="form-grid"><div class="field full"><label for="verifyCaseNumber">Case reference number</label><input id="verifyCaseNumber" maxlength="30" required placeholder="WA-2026-12345"></div></div><button class="button button-dark" type="submit">Verify Case Reference</button></form>
+            <div id="verifyCaseResult" class="hidden" style="margin-top:16px" aria-live="polite"></div>
+            <p class="smallprint">Roleplay-only verification. This static GitHub Pages version can search only records saved in the current browser; it is not a shared public database.</p>
+          </div>
+        </div>
+      </section>
+
+      <div class="trust-strip"><div class="container trust-items">
+        <div class="trust-item"><span class="trust-icon">§</span> Organized case submissions</div>
+        <div class="trust-item"><span class="trust-icon">◷</span> Court-date requests</div>
+        <div class="trust-item"><span class="trust-icon">✦</span> Southern FivePD community</div>
+      </div></div>
+
+      <section id="practice">
+        <div class="container">
+          <div class="section-head"><div class="section-kicker">How we can help</div><h2>Our practice areas</h2><p class="section-intro">Choose the legal role that best fits your character’s case or your application to the legal team.</p></div>
+          <div class="practice-grid">
+            <article class="practice-card"><div class="practice-icon">⚖</div><h3>Criminal Defense</h3><p>Representation for characters facing criminal charges, citations, or court proceedings.</p></article>
+            <article class="practice-card"><div class="practice-icon">§</div><h3>Criminal Justice</h3><p>Support with justice-system matters, procedure, and legal process within the roleplay community.</p></article>
+            <article class="practice-card"><div class="practice-icon">◇</div><h3>Civil Rights</h3><p>Review of roleplay disputes involving civil rights, treatment, and constitutional questions.</p></article>
+            <article class="practice-card"><div class="practice-icon">✚</div><h3>Personal Injury</h3><p>Claims and disputes involving injuries or damages arising from roleplay incidents.</p></article>
+            <article class="practice-card"><div class="practice-icon">▤</div><h3>General Practice</h3><p>General legal assistance, document preparation, and guidance across common RP matters.</p></article>
+            <article class="practice-card"><div class="practice-icon">⌂</div><h3>Community Support</h3><p>A clear place to submit information and coordinate with the legal team.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section id="lawyers" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+        <div class="container">
+          <div class="section-head"><div class="section-kicker">The legal team</div><h2>Our approved lawyers</h2><p class="section-intro">Lawyers appear here after an administrator reviews and approves their application.</p></div>
+          <div id="publicLawyers" class="lawyer-list"><div class="empty">No lawyers have been approved yet. Check back soon.</div></div>
+        </div>
+      </section>
+
+      <section id="portal" class="portal-section">
+        <div class="container">
+          <div class="section-head"><div class="section-kicker">Secure community portal</div><h2>How can we assist you?</h2><p class="section-intro">Create an account to manage your roleplay cases and requests. Already registered? Sign in below.</p></div>
+          <div class="portal-grid">
+            <div class="panel" id="accountPanel">
+              <h3 id="accountTitle">Create your account</h3><p class="panel-desc" id="accountDesc">Register to submit cases, request court dates, and track your submissions.</p>
+              <form id="signupForm">
+                <div class="form-grid">
+                  <div class="field"><label for="signupName">Full name / RP name</label><input id="signupName" maxlength="70" required autocomplete="name" placeholder="Your name"></div>
+                  <div class="field"><label for="signupEmail">Email address</label><input id="signupEmail" type="email" maxlength="120" required autocomplete="email" placeholder="name@example.com"></div>
+                  <div class="field"><label for="signupGameName">In-game name</label><input id="signupGameName" maxlength="70" required placeholder="Your FiveM character name"></div>
+                  <div class="field"><label for="signupDiscord">Discord name</label><input id="signupDiscord" maxlength="70" required placeholder="username or display name"></div>
+                  <div class="field full"><label for="signupPassword">Password</label><input id="signupPassword" type="password" minlength="8" maxlength="100" required autocomplete="new-password" placeholder="At least 8 characters"><span class="help">Use a password you do not use anywhere else.</span></div>
+                </div>
+                <button class="button button-dark" type="submit">Create Account →</button>
+              </form>
+              <div class="divider"></div>
+              <p class="muted" style="font-size:12px;margin:0">Already have an account? <button class="link-button" id="showLogin" type="button">Sign in instead</button></p>
+              <form id="loginForm" class="hidden" style="margin-top:14px">
+                <div class="field"><label for="loginEmail">Email address</label><input id="loginEmail" type="email" required autocomplete="username"></div>
+                <div class="field"><label for="loginPassword">Password</label><input id="loginPassword" type="password" required autocomplete="current-password"></div>
+                <div class="form-grid"><div class="field"><label for="loginGameName">In-game name</label><input id="loginGameName" maxlength="70" required placeholder="Your FiveM character name"></div><div class="field"><label for="loginDiscordName">Discord name</label><input id="loginDiscordName" maxlength="70" required placeholder="Your Discord name"></div></div>
+                <div class="form-actions"><button class="button button-dark" type="submit">Sign In</button><button class="link-button" id="showSignup" type="button">Create an account</button></div>
+              </form>
+              <div class="notice">This portal is for Southern FivePD roleplay only. Do not submit real-world legal, financial, medical, or other sensitive personal information.</div>
+            </div>
+
+            <div class="panel">
+              <h3>Open a case file</h3><p class="panel-desc">Have a case number and its separate case password? Enter them here to open that file on this browser.</p>
+              <form id="vaultForm">
+                <div class="field"><label for="vaultCaseId">Case number</label><input id="vaultCaseId" required maxlength="30" placeholder="WA-2026-12345"></div>
+                <div class="field"><label for="vaultPassword">Case password</label><input id="vaultPassword" type="password" required maxlength="100" placeholder="Enter the case password"></div>
+                <button class="button button-primary" type="submit">Unlock Case File →</button>
+              </form>
+              <div id="vaultResult" class="hidden" style="margin-top:16px"></div>
+              <div class="divider"></div>
+              <h3 style="font-size:20px">Apply to become a lawyer</h3><p class="panel-desc">Create an account first, then submit your lawyer application from your dashboard.</p>
+              <a class="button button-light" href="#portal" id="applyInfo">View application process</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section style="padding:48px 0">
+        <div class="container">
+          <div class="section-head" style="margin-bottom:18px"><div class="section-kicker">For the community</div><h2 style="font-size:30px">Stay connected with Southern FivePD</h2><p class="section-intro">Use the community Discord for roleplay coordination, announcements, and questions about the legal portal.</p></div>
+          <a class="button button-dark" href="https://discord.gg/CbP6tdjSdp" target="_blank" rel="noopener noreferrer">Open Southern FivePD Discord ↗</a>
+        </div>
+      </section>
+    </div>
+
+    <section id="userDashboard" class="dashboard hidden">
+      <div class="container">
+        <div class="dashboard-head"><div><div class="section-kicker">Client workspace</div><h2 id="welcomeTitle">Welcome back</h2><p class="muted" style="margin:0;font-size:13px">Manage your cases, court-date requests, and legal team application.</p></div><div class="form-actions"><button class="button button-light" id="backToSite" type="button">View Website</button><button class="button button-dark" id="logoutDash" type="button">Sign Out</button></div></div>
+        <div class="workspace-layout">
+          <aside class="workspace-sidebar" aria-label="Client workspace navigation">
+            <div class="sidebar-heading">Your workspace</div>
+            <button class="sidebar-button active" data-user-tab="overview" type="button"><span class="sidebar-icon">⌂</span> Overview</button>
+            <button class="sidebar-button" data-user-tab="cases" type="button"><span class="sidebar-icon">▤</span> My Cases</button>
+            <button class="sidebar-button" data-user-tab="dates" type="button"><span class="sidebar-icon">◷</span> Court Dates</button>
+            <button class="sidebar-button" data-user-tab="messages" type="button"><span class="sidebar-icon">✉</span> Case Messages</button>
+            <button class="sidebar-button hidden" id="lawyerDeskTab" data-user-tab="lawyerWork" type="button"><span class="sidebar-icon">⚖</span> Lawyer Desk</button>
+            <button class="sidebar-button" data-user-tab="lawyer" type="button"><span class="sidebar-icon">§</span> Apply to Become a Lawyer</button>
+            <button class="sidebar-button" id="openLawyerDirectory" type="button"><span class="sidebar-icon">♙</span> Lawyer Directory</button>
+            <button class="sidebar-button" data-user-tab="notifications" type="button"><span class="sidebar-icon">♢</span> Notifications</button>
+            <button class="sidebar-button" data-user-tab="quick" type="button"><span class="sidebar-icon">↗</span> Quick Links</button>
+            <div class="sidebar-note"><span class="status-dot"></span> Session active<br><small>Signs out when this tab session ends.</small></div>
+          </aside>
+          <div class="workspace-main">
+            <div class="stats">
+              <div class="stat"><strong id="statCases">0</strong><span>Your cases</span></div>
+              <div class="stat"><strong id="statDates">0</strong><span>Court requests</span></div>
+              <div class="stat"><strong id="statOpen">0</strong><span>Open matters</span></div>
+              <div class="stat"><strong id="statLawyer">—</strong><span>Lawyer status</span></div>
+            </div>
+            <div class="dash-grid">
+              <div>
+                <div class="dash-panel" data-user-panel="cases"><div class="dashboard-head" style="margin-bottom:14px;align-items:center"><h3 style="margin:0">Your case files</h3><button class="button button-primary button-small" id="openNewCase" type="button">+ New Case</button></div><div id="myCases" class="case-list"><div class="empty">You have not submitted a case yet.</div></div></div>
+                <div class="dash-panel" data-user-panel="dates"><div class="dashboard-head" style="margin-bottom:14px;align-items:center"><h3 style="margin:0">Court-date requests &amp; hearings</h3><button class="button button-light button-small" id="openNewDate" type="button">+ Request Date</button></div><div id="myDates" class="case-list"><div class="empty">No court-date requests yet.</div></div><div class="divider"></div><h3 style="font-size:18px">Your hearing calendar</h3><div id="myCourtCalendar" class="calendar-list"><div class="empty">No scheduled hearings yet.</div></div></div>
+                <div class="dash-panel" data-user-panel="messages"><h3>Private case messages</h3><p class="panel-desc">Open one of your cases to message the assigned lawyer. Messages are limited to the client, assigned lawyer, and administrators.</p><div id="messageCaseList" class="case-list"><div class="empty">No cases are available for messaging yet.</div></div></div>
+              </div>
+              <div>
+                <div class="dash-panel hidden" id="lawyerWorkPanel" data-user-panel="lawyerWork"><h3>Lawyer desk</h3><p class="panel-desc">Your assigned roleplay matters, availability, and activity summary.</p><div class="field"><label for="lawyerAvailability">Public availability</label><select id="lawyerAvailability" class="status-select"><option>Available</option><option>Busy</option><option>Unavailable</option></select></div><div id="lawyerWorkStats" class="stats" style="grid-template-columns:repeat(3,1fr)"></div><div class="divider"></div><h3 style="font-size:18px">Assigned cases</h3><div id="lawyerAssignedCases" class="case-list"><div class="empty">No cases have been assigned to you.</div></div></div>
+                <div class="dash-panel" data-user-panel="lawyer"><h3>Lawyer application</h3><div id="lawyerStatus"><p class="muted" style="font-size:12px">You have not applied to join the legal team.</p></div><div id="lawyerApplyArea"><button class="button button-dark button-small" id="openLawyerApply" type="button">Apply to Become a Lawyer</button></div></div>
+                <div class="dash-panel" data-user-panel="notifications"><h3>Website notifications <span id="notificationCount" class="pill" style="vertical-align:middle">0</span></h3><div id="userNotifications" class="notification-list"><div class="empty">No notifications yet.</div></div></div>
+                <div class="dash-panel" data-user-panel="quick"><h3>Quick links</h3><div style="display:grid;gap:9px"><a class="button button-light" href="https://discord.gg/CbP6tdjSdp" target="_blank" rel="noopener noreferrer">Southern FivePD Discord ↗</a><button class="button button-light" id="openNewCase2" type="button">Submit a new case</button></div><p class="smallprint">Keep your case number and case password somewhere safe. The case password cannot be reset in this browser-only version.</p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="adminDashboard" class="dashboard hidden">
+      <div class="container">
+        <div class="dashboard-head"><div><div class="section-kicker">Restricted workspace</div><h2>Administration panel</h2><p class="muted" style="margin:0;font-size:13px">Review applications, organize case files, and manage court-date requests.</p></div><div class="form-actions"><button class="button button-light" id="adminBack" type="button">View Website</button><button class="button button-dark" id="adminExit" type="button">Close Admin</button></div></div>
+        <div class="workspace-layout admin-workspace">
+          <aside class="workspace-sidebar admin-sidebar" aria-label="Administrator navigation">
+            <div class="sidebar-heading">Administration</div>
+            <div class="admin-tabs">
+              <button class="tab-button active" data-tab="cases" type="button"><span class="sidebar-icon">▤</span> Cases</button>
+              <button class="tab-button" data-tab="applications" type="button"><span class="sidebar-icon">§</span> Lawyer Applications</button>
+              <button class="tab-button" data-tab="dates" type="button"><span class="sidebar-icon">◷</span> Court Calendar</button>
+              <button class="tab-button" data-tab="team" type="button"><span class="sidebar-icon">⚖</span> Lawyers &amp; Assignments</button>
+              <button class="tab-button" data-tab="publicLog" type="button"><span class="sidebar-icon">▣</span> Public Log</button>
+              <button class="tab-button" data-tab="announcements" type="button"><span class="sidebar-icon">✦</span> Announcements</button>
+              <button class="tab-button" data-tab="accounts" type="button"><span class="sidebar-icon">◎</span> Accounts</button>
+              <button class="tab-button" data-tab="backup" type="button"><span class="sidebar-icon">↧</span> Backup / Restore</button>
+            </div>
+            <div class="sidebar-note"><span class="status-dot"></span> Admin session active<br><small>Session-only access</small></div>
+          </aside>
+          <div class="workspace-main">
+            <div class="notice">Live refresh works across open tabs in this same browser. GitHub Pages cannot share live accounts or case records between different visitors or devices without a connected database. Admin verification uses a registered account plus the access code, but it is not server-secure.</div>
+            <div class="stats"><div class="stat"><strong id="adminStatCases">0</strong><span>Total cases</span></div><div class="stat"><strong id="adminStatWins">0</strong><span>Cases won</span></div><div class="stat"><strong id="adminStatPending">0</strong><span>Pending applications</span></div><div class="stat"><strong id="adminStatDates">0</strong><span>Date requests</span></div><div class="stat"><strong id="adminStatUsers">0</strong><span>Accounts</span></div></div>
+            <div class="dash-panel" id="adminTabContent"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div id="footerCta" class="cta-band"><div class="container cta-inner"><div><h2>Ready to get started?</h2><p>Sign in to manage your roleplay legal matters or connect with our community.</p></div><a class="button button-primary" href="#portal">Enter Client Portal →</a></div></div>
+  </main>
+
+  <footer><div class="container footer-inner"><div><div class="footer-brand">WHITAKER &amp; ASSOCIATES LAW GROUP© 2026</div><div>All Rights Reserved. · Southern FivePD Roleplay</div></div><div class="footer-links"><a href="#practice">Practice Areas</a><a href="#portal">Client Portal</a><a href="https://discord.gg/CbP6tdjSdp" target="_blank" rel="noopener noreferrer">Discord</a><a href="#" id="adminAccessLink">Admin</a></div></div><div class="container smallprint" style="color:#798698">Fictional roleplay portal. Not a real law firm and not a provider of legal services. This static demo stores information in this browser only and synchronizes open tabs on this browser; it does not share records across visitors or devices.</div></footer>
+
+  <!-- Case creation modal -->
+  <div id="caseModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="caseModalTitle"><div class="modal"><div class="modal-top"><div><h3 id="caseModalTitle">Create a new case</h3><p class="panel-desc">Complete the details below. A unique case number will be generated.</p></div><button class="close-button" data-close="caseModal" aria-label="Close">×</button></div>
+    <form id="caseForm"><div class="form-grid">
+      <div class="field"><label for="caseGameName">Your in-game name</label><input id="caseGameName" required maxlength="70" placeholder="Your FiveM character name"></div>
+      <div class="field"><label for="caseDiscordName">Your Discord name</label><input id="caseDiscordName" required maxlength="70" placeholder="Your Discord name"></div>
+      <div class="field"><label for="caseType">Case type</label><select id="caseType" required><option value="Criminal Defense">Criminal Defense</option><option value="Criminal Justice">Criminal Justice</option><option value="Civil Rights">Civil Rights</option><option value="Personal Injury">Personal Injury</option><option value="General Practice">General Practice</option><option value="Other">Other</option></select></div>
+      <div class="field"><label for="caseClient">Client / RP name</label><input id="caseClient" required maxlength="80" placeholder="Name involved in the case"></div>
+      <div class="field"><label for="caseOther">Other party (optional)</label><input id="caseOther" maxlength="80" placeholder="Other person / agency"></div>
+      <div class="field"><label for="casePreferredDate">Preferred court date (optional)</label><input id="casePreferredDate" type="date"></div>
+      <div class="field full"><label for="caseSummary">Case summary</label><textarea id="caseSummary" required maxlength="3000" placeholder="Describe the roleplay matter and what assistance is being requested."></textarea></div>
+      <div class="field"><label for="casePass">Create a case password</label><input id="casePass" type="password" minlength="8" maxlength="100" required placeholder="At least 8 characters"></div>
+      <div class="field"><label for="casePassConfirm">Confirm case password</label><input id="casePassConfirm" type="password" minlength="8" maxlength="100" required placeholder="Re-enter case password"></div>
+    </div><div class="notice">Your case password is separate from your account password. Save it with the case number. This demo cannot recover a forgotten case password.</div><div class="form-actions"><button class="button button-dark" type="submit">Submit Case</button><button class="button button-light" data-close="caseModal" type="button">Cancel</button></div></form>
+  </div></div>
+
+  <!-- Court date modal -->
+  <div id="dateModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="dateModalTitle"><div class="modal"><div class="modal-top"><div><h3 id="dateModalTitle">Request a court date</h3><p class="panel-desc">Your request will be marked pending until an administrator reviews it.</p></div><button class="close-button" data-close="dateModal" aria-label="Close">×</button></div>
+    <form id="dateForm"><div class="form-grid">
+      <div class="field"><label for="dateCase">Related case</label><select id="dateCase" required></select></div>
+      <div class="field"><label for="dateKind">Proceeding type</label><select id="dateKind"><option>Initial appearance</option><option>Arraignment</option><option>Motion hearing</option><option>Pre-trial hearing</option><option>Trial</option><option>Other</option></select></div>
+      <div class="field"><label for="dateWanted">Requested date</label><input id="dateWanted" type="date" required></div>
+      <div class="field"><label for="dateTime">Requested time</label><input id="dateTime" type="time" required></div>
+      <div class="field full"><label for="dateLocation">Court location / room</label><input id="dateLocation" maxlength="120" placeholder="Courtroom or location" required></div>
+      <div class="field full"><label for="dateNotes">Additional notes (optional)</label><textarea id="dateNotes" maxlength="1200" placeholder="Anything the court coordinator should know"></textarea></div>
+    </div><div class="form-actions"><button class="button button-dark" type="submit">Send Date Request</button><button class="button button-light" data-close="dateModal" type="button">Cancel</button></div></form>
+  </div></div>
+
+  <!-- Lawyer application modal -->
+  <div id="lawyerModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="lawyerModalTitle"><div class="modal"><div class="modal-top"><div><h3 id="lawyerModalTitle">Lawyer application</h3><p class="panel-desc">Applications are reviewed by the site administrator.</p></div><button class="close-button" data-close="lawyerModal" aria-label="Close">×</button></div>
+    <form id="lawyerForm"><div class="field"><label for="lawyerPublicName">Lawyer name shown on the website</label><input id="lawyerPublicName" maxlength="80" required placeholder="Name to display on your lawyer profile"></div>
+      <div class="field"><label for="lawyerAvatar">Profile photo URL (optional)</label><input id="lawyerAvatar" type="url" maxlength="500" placeholder="https://example.com/your-avatar.jpg"><span class="help">Use a direct HTTPS image link. A letter avatar is used when left blank.</span></div>
+      <div class="field"><label for="lawyerType">Type of lawyer / legal specialty</label><select id="lawyerType" required><option>Defense Lawyer</option><option>Criminal Justice Lawyer</option><option>Civil Rights Lawyer</option><option>Personal Injury Lawyer</option><option>General Practice Lawyer</option></select></div>
+      <div class="field"><label for="lawyerExperience">Public description and experience</label><textarea id="lawyerExperience" required maxlength="1800" placeholder="Describe the legal services you provide in roleplay, your experience, and what makes your character a good fit. This will appear on your profile if approved."></textarea></div>
+      <div class="form-actions"><button class="button button-dark" type="submit">Submit Application</button><button class="button button-light" data-close="lawyerModal" type="button">Cancel</button></div></form>
+  </div></div>
+
+  <!-- Case view/edit modal -->
+  <div id="viewCaseModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="viewCaseTitle"><div class="modal"><div class="modal-top"><div><h3 id="viewCaseTitle">Case file</h3><p class="panel-desc" id="viewCaseSubtitle"></p></div><button class="close-button" data-close="viewCaseModal" aria-label="Close">×</button></div><div id="viewCaseContent"></div></div></div>
+
+  <!-- Admin sign-in modal -->
+  <div id="adminLoginModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="adminLoginTitle"><div class="modal" style="max-width:440px"><div class="modal-top"><div><h3 id="adminLoginTitle">Administrator sign in</h3><p class="panel-desc">Verify your registered account, then enter the separate administrator access code.</p></div><button class="close-button" data-close="adminLoginModal" aria-label="Close">×</button></div><form id="adminLoginForm"><div class="field"><label for="adminEmail">Administrator email</label><input id="adminEmail" type="email" required autocomplete="username" placeholder="Registered account email"></div><div class="field"><label for="adminPassword">Account password</label><input id="adminPassword" type="password" required autocomplete="current-password" placeholder="Your registered account password"></div><div class="field"><label for="adminCode">Administrator password / access code</label><input id="adminCode" type="password" required autocomplete="off" placeholder="Enter admin access code"></div><div class="form-actions"><button class="button button-dark" type="submit">Verify &amp; Enter Admin</button></div></form><p class="smallprint">Use an account already registered on this browser. This is a static demo: the code and browser data are not protected by a server.</p></div></div>
+
+  <!-- Admin edit modal -->
+  <div id="editModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="editModalTitle"><div class="modal"><div class="modal-top"><div><h3 id="editModalTitle">Edit record</h3><p class="panel-desc" id="editModalDesc">Update record details.</p></div><button class="close-button" data-close="editModal" aria-label="Close">×</button></div><form id="editForm"><input id="editRecordId" type="hidden"><input id="editRecordType" type="hidden"><div id="editFields"></div><div class="form-actions"><button class="button button-dark" type="submit">Save Changes</button><button class="button button-light" data-close="editModal" type="button">Cancel</button></div></form></div></div>
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script>
+  (() => {
+    'use strict';
+    // GitHub Pages demo: data lives in this browser's localStorage, not in a shared database.
+    const STORAGE_KEY = 'whitaker_associates_portal_v1';
+    const ADMIN_CODE = 'S5PDADMIN'; // Visible in page source. Replace with server-side auth before production.
+    const $ = (id) => document.getElementById(id);
+    function applyTheme(theme, announce=false){
+      const selected=theme==='dark'?'dark':'light';
+      document.documentElement.dataset.theme=selected;
+      try{localStorage.setItem('wa_theme_v2',selected);}catch(_e){}
+      const toggle=$('themeToggle');
+      if(toggle){
+        const dark=selected==='dark';
+        toggle.textContent=dark?'☀ Light mode':'🌙 Dark mode';
+        toggle.setAttribute('aria-label',dark?'Switch to light mode':'Switch to dark mode');
+        toggle.setAttribute('aria-pressed',String(dark));
+      }
+      const meta=document.querySelector('meta[name="theme-color"]');
+      if(meta)meta.content=selected==='dark'?'#0b1220':'#101a2b';
+      if(announce&&typeof toast==='function')toast(selected==='dark'?'Dark mode enabled.':'Light mode enabled.');
+    }
+    const todayISO = () => new Date().toISOString().slice(0,10);
+    const newId = (prefix) => prefix + '-' + Date.now().toString(36).toUpperCase() + '-' + Math.random().toString(36).slice(2,7).toUpperCase();
+    const safe = (value='') => String(value).replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+    const dateLabel = (value) => value ? new Date(value + 'T12:00:00').toLocaleDateString(undefined,{year:'numeric',month:'short',day:'numeric'}) : 'Not set';
+    const timeLabel = (value) => value ? new Date('2000-01-01T'+value).toLocaleTimeString(undefined,{hour:'numeric',minute:'2-digit'}) : '';
+    const blankData = () => ({version:3,accounts:[],cases:[],dates:[],lawyerApps:[],notifications:[],announcements:[],messages:[],publicLogs:[]});
+    let data = loadData();
+    let currentUser = null;
+    let adminMode = false;
+    let activeAdminTab = 'cases';
+    let activeUserTab = 'overview';
+    let sessionRole = 'user';
+    let activeCaseViewId = null;
+    const liveChannel = ('BroadcastChannel' in window) ? new BroadcastChannel(STORAGE_KEY + '_live') : null;
+
+    function loadData(){
+      try{
+        const raw=localStorage.getItem(STORAGE_KEY);if(!raw)return blankData();
+        const parsed=JSON.parse(raw);
+        return {...blankData(),...parsed,version:3,
+          accounts:Array.isArray(parsed.accounts)?parsed.accounts:[],
+          cases:Array.isArray(parsed.cases)?parsed.cases:[],
+          dates:Array.isArray(parsed.dates)?parsed.dates:[],
+          lawyerApps:Array.isArray(parsed.lawyerApps)?parsed.lawyerApps:[],
+          notifications:Array.isArray(parsed.notifications)?parsed.notifications:[],
+          announcements:Array.isArray(parsed.announcements)?parsed.announcements:[],messages:Array.isArray(parsed.messages)?parsed.messages:[],publicLogs:Array.isArray(parsed.publicLogs)?parsed.publicLogs:[]};
+      }catch(err){console.error('Could not read saved portal data',err);return blankData();}
+    }
+    function saveData(){
+      try{localStorage.setItem(STORAGE_KEY,JSON.stringify(data));liveChannel?.postMessage({type:'refresh'});return true;}
+      catch(err){console.error('Could not save portal data',err);toast('Unable to save. Browser storage may be full or disabled. Export a backup and try again.');return false;}
+    }
+    function refreshFromOtherTab(){
+      data=loadData();
+      if(adminMode)renderAdminDashboard();
+      else if(currentUser)renderUserDashboard();
+      else {renderPublicLawyers();renderPublicAnnouncements();renderPublicInformation();renderPublicMetrics();}
+      if(activeCaseViewId&&!$('viewCaseModal').classList.contains('hidden'))openCaseView(activeCaseViewId,sessionRole==='admin');
+    }
+    if(liveChannel)liveChannel.addEventListener('message',refreshFromOtherTab);
+    window.addEventListener('pagehide',()=>liveChannel?.close());
+    window.addEventListener('storage',event=>{if(event.key===STORAGE_KEY)refreshFromOtherTab();});
+    function toast(message){const el=$('toast');el.textContent=message;el.classList.remove('hidden');clearTimeout(toast.timer);toast.timer=setTimeout(()=>el.classList.add('hidden'),3800);}
+    function showModal(id){$(id).classList.remove('hidden');}
+    function closeModal(id){$(id).classList.add('hidden');if(id==='viewCaseModal')activeCaseViewId=null;}
+    function showLoginMode(showLogin){$('signupForm').classList.toggle('hidden',showLogin);$('loginForm').classList.toggle('hidden',!showLogin);$('accountTitle').textContent=showLogin?'Sign in to your account':'Create your account';$('accountDesc').textContent=showLogin?'Access your case files and court-date requests.':'Register to submit cases, request court dates, and track your submissions.';}
+    function setUserTab(tab='overview'){
+      activeUserTab=tab;
+      document.querySelectorAll('[data-user-panel]').forEach(panel=>{const isLawyerDesk=panel.dataset.userPanel==='lawyerWork';const approved=isLawyerDesk&&!!approvedLawyer(currentUser?.email);panel.classList.toggle('hidden',isLawyerDesk&&!approved||(tab!=='overview'&&panel.dataset.userPanel!==tab));});
+      document.querySelectorAll('[data-user-tab]').forEach(button=>button.classList.toggle('active',button.dataset.userTab===tab));
+    }
+    function bytesToHex(bytes){return Array.from(bytes,b=>b.toString(16).padStart(2,'0')).join('');}
+    function hexToBytes(hex){return new Uint8Array((hex.match(/.{1,2}/g)||[]).map(x=>parseInt(x,16)));}
+    async function hashPassword(password,saltHex){
+      if(!window.crypto?.subtle)throw new Error('Password hashing requires HTTPS. Open this site through GitHub Pages or a localhost server.');
+      const salt=saltHex?hexToBytes(saltHex):crypto.getRandomValues(new Uint8Array(16));
+      const material=await crypto.subtle.importKey('raw',new TextEncoder().encode(password),'PBKDF2',false,['deriveBits']);
+      const bits=await crypto.subtle.deriveBits({name:'PBKDF2',salt,iterations:150000,hash:'SHA-256'},material,256);
+      return {salt:bytesToHex(salt),hash:bytesToHex(new Uint8Array(bits))};
+    }
+    async function passwordMatches(password,record){const result=await hashPassword(password,record.salt);return result.hash===record.hash;}
+    function getAccount(email){return data.accounts.find(a=>a.email.toLowerCase()===email.toLowerCase());}
+    function myCases(){return currentUser?data.cases.filter(c=>c.ownerEmail===currentUser.email):[];}
+    function myDates(){return currentUser?data.dates.filter(d=>d.ownerEmail===currentUser.email):[];}
+    function myApplication(){return currentUser?data.lawyerApps.find(a=>a.ownerEmail===currentUser.email):null;}
+    function currentApproved(){return data.lawyerApps.filter(a=>a.status==='Approved');}
+    const CASE_STATUSES=['Pending','Under Review','In Progress','Won','Lost'];
+    function caseStatus(value){return value==='Open'?'Pending':value==='Closed'?'Lost':CASE_STATUSES.includes(value)?value:'Pending';}
+    function statusClass(value){const v=caseStatus(value);return v==='Won'?'approved':v==='Lost'?'rejected':v==='In Progress'?'confirmed':v==='Under Review'?'pending':'open';}
+    function approvedLawyer(email){return currentApproved().find(a=>a.ownerEmail===email)||null;}
+    function lawyerName(email){const a=approvedLawyer(email);return a?.name||'Unassigned';}
+    function safeImageUrl(value){try{const u=new URL(value);return u.protocol==='https:'?u.href:'';}catch(_e){return '';}}
+    function assignedCases(email){return data.cases.filter(c=>c.assignedLawyerEmail===email);}
+    function lawyerStats(app){const all=assignedCases(app.ownerEmail);return {open:all.filter(c=>!['Won','Lost'].includes(caseStatus(c.status))).length,completed:all.filter(c=>['Won','Lost'].includes(caseStatus(c.status))).length,wins:all.filter(c=>caseStatus(c.status)==='Won').length,losses:all.filter(c=>caseStatus(c.status)==='Lost').length};}
+    function canAccessCaseMessages(c){return !!currentUser&&(sessionRole==='admin'||c.ownerEmail===currentUser.email||c.assignedLawyerEmail===currentUser.email);}
+    function pushNotification(email,title,message,kind='update'){
+      if(!email)return;
+      data.notifications.unshift({id:newId('NTF'),email,title,message,kind,createdAt:Date.now(),read:false});
+      if(data.notifications.length>250)data.notifications.length=250;
+    }
+    function renderPublicMetrics(){
+      $('publicWinCount').textContent=data.cases.filter(c=>caseStatus(c.status)==='Won').length;
+      $('publicLawyerCount').textContent=currentApproved().length;
+      $('publicCaseCount').textContent=data.cases.length;
+      $('publicActiveClientCount').textContent=new Set(data.cases.filter(c=>!['Won','Lost'].includes(caseStatus(c.status))).map(c=>c.ownerEmail)).size;
+    }
+    function renderPublicAnnouncements(){
+      const host=$('publicAnnouncements');if(!host)return;
+      const items=(data.announcements||[]).slice().sort((a,b)=>b.createdAt-a.createdAt).slice(0,6);
+      host.innerHTML=items.length?items.map(a=>`<article class="announcement-card"><h3>${safe(a.title)}</h3><p>${safe(a.message)}</p><div class="announcement-meta">${dateLabel(new Date(a.createdAt).toISOString().slice(0,10))} · ${safe(a.author||'Administration')}</div></article>`).join(''):'<div class="empty" style="grid-column:1/-1">No announcements have been posted yet.</div>';
+    }
+
+    function renderPublicInformation(){
+      const logHost=$('publicActivityLog');
+      if(logHost){const logs=(data.publicLogs||[]).filter(x=>x.published!==false).slice().sort((a,b)=>b.createdAt-a.createdAt).slice(0,10);logHost.innerHTML=logs.length?logs.map(x=>`<article class="activity-item"><h4>${safe(x.title)}</h4><p>${safe(x.message)}</p><small>${safe(x.category||'Public update')} · ${new Date(x.createdAt).toLocaleString()}</small></article>`).join(''):'<div class="empty">No public updates have been posted.</div>';}
+      const calendar=$('publicCourtCalendar');
+      if(calendar){const now=todayISO();const hearings=data.dates.filter(d=>d.status==='Confirmed'&&d.publicListed&&d.date>=now).slice().sort((a,b)=>(a.date+a.time).localeCompare(b.date+b.time)).slice(0,8);calendar.innerHTML=hearings.length?hearings.map(d=>{const dt=new Date(d.date+'T12:00:00');return `<article class="calendar-card"><div class="calendar-date"><strong>${dt.getDate()}</strong>${dt.toLocaleDateString(undefined,{month:'short'})}</div><div><h4>${safe(d.kind||'Court hearing')} · ${safe(d.caseNumber)}</h4><p>${timeLabel(d.time)} · ${safe(d.location||'Location to be announced')}</p><p>Judge: ${safe(d.assignedJudge||'To be announced')} · Attorney: ${safe(d.assignedLawyerName||((d.assignedLawyerEmail&&approvedLawyer(d.assignedLawyerEmail))?lawyerName(d.assignedLawyerEmail):'To be assigned'))}</p></div><span class="pill confirmed">Confirmed</span></article>`;}).join(''):'<div class="empty">No public hearings are currently listed.</div>';}
+    }
+
+    function showPublic(){
+      $('publicSite').classList.remove('hidden');$('userDashboard').classList.add('hidden');$('adminDashboard').classList.add('hidden');$('footerCta').classList.remove('hidden');
+      $('navDashboard').classList.toggle('hidden',!currentUser);$('navLogin').classList.toggle('hidden',!!currentUser);$('navLogout').classList.toggle('hidden',!currentUser);adminMode=false;
+      renderPublicLawyers();renderPublicAnnouncements();renderPublicInformation();renderPublicMetrics();window.scrollTo({top:0,behavior:'smooth'});
+    }
+    function showUserDashboard(){
+      if(!currentUser){showPublic();return;}
+      $('publicSite').classList.add('hidden');$('userDashboard').classList.remove('hidden');$('adminDashboard').classList.add('hidden');$('footerCta').classList.add('hidden');
+      $('navDashboard').classList.remove('hidden');$('navLogin').classList.add('hidden');$('navLogout').classList.remove('hidden');adminMode=false;
+      renderUserDashboard();setUserTab(activeUserTab||'overview');window.scrollTo({top:0,behavior:'smooth'});
+    }
+    function showAdminDashboard(){
+      adminMode=true;$('publicSite').classList.add('hidden');$('userDashboard').classList.add('hidden');$('adminDashboard').classList.remove('hidden');$('footerCta').classList.add('hidden');
+      $('navDashboard').classList.add('hidden');$('navLogin').classList.add('hidden');$('navLogout').classList.add('hidden');renderAdminDashboard();window.scrollTo({top:0,behavior:'smooth'});
+    }
+    function renderPublicLawyers(){
+      const host=$('publicLawyers');const lawyers=currentApproved();
+      if(!lawyers.length){host.innerHTML='<div class="empty" style="grid-column:1/-1">No lawyers have been approved yet. Check back soon.</div>';renderPublicMetrics();return;}
+      host.innerHTML=lawyers.map(a=>{const stats=lawyerStats(a),img=safeImageUrl(a.avatarUrl);return `<article class="lawyer-card"><div class="lawyer-profile-top">${img?`<img class="profile-photo" src="${safe(img)}" alt="${safe(a.name)} profile photo" loading="lazy">`:`<div class="avatar-fallback">${safe((a.name||'L').trim().charAt(0).toUpperCase())}</div>`}<div><h3>${safe(a.name)}</h3><p>${safe(a.role)}</p><span class="pill ${a.availability==='Unavailable'?'rejected':a.availability==='Busy'?'pending':'approved'}">${safe(a.availability||'Available')}</span></div></div><p class="lawyer-description">${safe(a.experience||a.description||'Approved Southern FivePD legal representative.')}</p><div class="lawyer-kpis"><span class="lawyer-kpi"><strong>${stats.open}</strong>Open</span><span class="lawyer-kpi"><strong>${stats.completed}</strong>Completed</span><span class="lawyer-kpi"><strong>${stats.wins}</strong>Wins</span><span class="lawyer-kpi"><strong>${stats.losses}</strong>Losses</span></div></article>`;}).join('');
+      renderPublicMetrics();
+    }
+    function renderUserDashboard(){
+      const cases=myCases(),dates=myDates(),app=myApplication(),lawyer=app&&app.status==='Approved'?app:null;
+      $('welcomeTitle').textContent='Welcome, '+currentUser.name;
+      $('statCases').textContent=cases.length;$('statDates').textContent=dates.length;$('statOpen').textContent=cases.filter(c=>!['Won','Lost'].includes(caseStatus(c.status))).length;$('statLawyer').textContent=app?(app.status==='Approved'?'Approved':app.status==='Rejected'?'Not approved':'Pending'):'—';
+      $('myCases').innerHTML=cases.length?cases.slice().sort((a,b)=>b.createdAt-a.createdAt).map(c=>`<div class="case-item"><div><h4>${safe(c.title||c.type)} <span class="pill ${statusClass(c.status)}">${safe(caseStatus(c.status))}</span></h4><div class="case-meta">${safe(c.caseNumber)} · ${safe(c.type)} · ${lawyerName(c.assignedLawyerEmail)} · Submitted ${dateLabel(c.createdDate)}</div></div><button class="button button-light button-small" data-user-view-case="${safe(c.id)}" type="button">View File</button></div>`).join(''):'<div class="empty">You have not submitted a case yet. Select “New Case” to get started.</div>';
+      $('myDates').innerHTML=dates.length?dates.slice().sort((a,b)=>(a.date+a.time).localeCompare(b.date+b.time)).map(d=>`<div class="case-item"><div><h4>${safe(d.kind)} <span class="pill ${d.status==='Confirmed'?'confirmed':d.status==='Rejected'?'rejected':'pending'}">${safe(d.status)}</span></h4><div class="case-meta">${safe(d.caseNumber)} · ${dateLabel(d.date)} at ${timeLabel(d.time)}</div><div class="case-meta">Judge: ${safe(d.assignedJudge||'Pending')} · Attorney: ${safe(d.assignedLawyerName||((d.assignedLawyerEmail&&approvedLawyer(d.assignedLawyerEmail))?lawyerName(d.assignedLawyerEmail):'Pending'))}</div></div><div class="case-meta">${safe(d.location)}</div></div>`).join(''):'<div class="empty">No court-date requests yet.</div>';
+      const upcoming=dates.filter(d=>d.status==='Confirmed'&&d.date>=todayISO()).sort((a,b)=>(a.date+a.time).localeCompare(b.date+b.time));
+      $('myCourtCalendar').innerHTML=upcoming.length?upcoming.map(d=>`<article class="calendar-card"><div class="calendar-date"><strong>${new Date(d.date+'T12:00:00').getDate()}</strong>${new Date(d.date+'T12:00:00').toLocaleDateString(undefined,{month:'short'})}</div><div><h4>${safe(d.kind)} · ${safe(d.caseNumber)}</h4><p>${timeLabel(d.time)} · ${safe(d.location)}</p><p>Judge: ${safe(d.assignedJudge||'Pending')} · Attorney: ${safe(d.assignedLawyerName||((d.assignedLawyerEmail&&approvedLawyer(d.assignedLawyerEmail))?lawyerName(d.assignedLawyerEmail):'Pending'))}</p></div><span class="pill confirmed">Confirmed</span></article>`).join(''):'<div class="empty">No confirmed upcoming hearings yet.</div>';
+      const notifications=data.notifications.filter(n=>n.email===currentUser.email).slice().sort((a,b)=>b.createdAt-a.createdAt);
+      $('notificationCount').textContent=notifications.length;
+      $('userNotifications').innerHTML=notifications.length?notifications.slice(0,12).map(n=>`<div class="notification-item"><strong>${safe(n.title)}</strong><p>${safe(n.message)}</p><small>${new Date(n.createdAt).toLocaleString()}</small></div>`).join(''):'<div class="empty">No notifications yet. Updates about your case, messages, lawyer application, and court requests will appear here.</div>';
+      const messageCases=cases.filter(c=>c.assignedLawyerEmail||c.ownerEmail===currentUser.email);
+      const ownAndAssigned=Array.from(new Map([...cases,...(lawyer?assignedCases(currentUser.email):[])].map(c=>[c.id,c])).values());
+      $('messageCaseList').innerHTML=ownAndAssigned.length?ownAndAssigned.map(c=>`<div class="case-item"><div><h4>${safe(c.caseNumber)} · ${safe(c.title||c.type)}</h4><div class="case-meta">Assigned lawyer: ${safe(lawyerName(c.assignedLawyerEmail))} · ${safe(caseStatus(c.status))}</div></div><button class="button button-light button-small" data-message-case="${safe(c.id)}">Open messages</button></div>`).join(''):'<div class="empty">Private messaging becomes available when a lawyer is assigned to a case.</div>';
+      $('messageCaseList').querySelectorAll('[data-message-case]').forEach(b=>b.addEventListener('click',()=>openCaseView(b.dataset.messageCase,false)));
+      const assigned=lawyer?assignedCases(currentUser.email):[];
+      const assignedHearings=lawyer?data.dates.filter(d=>d.assignedLawyerEmail===currentUser.email).sort((a,b)=>(a.date+a.time).localeCompare(b.date+b.time)):[];
+      $('lawyerDeskTab').classList.toggle('hidden',!lawyer);$('lawyerWorkPanel').classList.toggle('hidden',!lawyer);
+      if(lawyer){
+        $('lawyerAvailability').value=lawyer.availability||'Available';
+        const stats=lawyerStats(lawyer);$('lawyerWorkStats').innerHTML=`<div class="stat"><strong>${stats.open}</strong><span>Open cases</span></div><div class="stat"><strong>${stats.completed}</strong><span>Completed</span></div><div class="stat"><strong>${stats.wins}/${stats.losses}</strong><span>Wins / losses</span></div>`;
+        $('lawyerAssignedCases').innerHTML=assigned.length?assigned.map(c=>`<div class="case-item"><div><h4>${safe(c.caseNumber)} <span class="pill ${statusClass(c.status)}">${safe(caseStatus(c.status))}</span></h4><div class="case-meta">${safe(c.title||c.type)} · Client ${safe(c.client)} · ${dateLabel(c.createdDate)}</div></div><button class="button button-light button-small" data-lawyer-case="${safe(c.id)}">Open case</button></div>`).join(''):'<div class="empty">No cases have been assigned to you.</div>';
+        $('lawyerAssignedCases').querySelectorAll('[data-lawyer-case]').forEach(b=>b.addEventListener('click',()=>openCaseView(b.dataset.lawyerCase,false)));
+        $('lawyerAssignedCases').insertAdjacentHTML('afterend',`<div class="divider"></div><h3 style="font-size:18px">Assigned hearings</h3><div class="calendar-list">${assignedHearings.length?assignedHearings.map(d=>`<article class="calendar-card"><div class="calendar-date"><strong>${d.date?new Date(d.date+'T12:00:00').getDate():'—'}</strong>${d.date?new Date(d.date+'T12:00:00').toLocaleDateString(undefined,{month:'short'}):'TBD'}</div><div><h4>${safe(d.kind)} · ${safe(d.caseNumber)}</h4><p>${dateLabel(d.date)} at ${timeLabel(d.time)} · ${safe(d.location||'Location TBD')}</p><p>Judge: ${safe(d.assignedJudge||'Pending')}</p></div><span class="pill ${d.status==='Confirmed'?'confirmed':d.status==='Rejected'?'rejected':'pending'}">${safe(d.status)}</span></article>`).join(''):'<div class="empty">No hearings have been assigned to you.</div>'}</div>`);
+      }
+      if(app){$('lawyerStatus').innerHTML=`<p style="font-size:13px;margin:0 0 8px"><strong>${safe(app.role)}</strong></p><span class="pill ${app.status.toLowerCase()}">${safe(app.status)}</span><p class="muted" style="font-size:12px;margin:10px 0 0">${safe(app.adminNote||'Your application is '+app.status.toLowerCase()+'.')}</p>`;$('lawyerApplyArea').innerHTML=app.status==='Rejected'?'<button class="button button-dark button-small" id="reapplyLawyer" type="button">Submit a new application</button>':'<p class="smallprint">You already have an application on file.</p>';const re=$('reapplyLawyer');if(re)re.addEventListener('click',openLawyerModal);}
+      else{$('lawyerStatus').innerHTML='<p class="muted" style="font-size:12px">You have not applied to join the legal team.</p>';$('lawyerApplyArea').innerHTML='<button class="button button-dark button-small" id="openLawyerApply" type="button">Apply to Become a Lawyer</button>';$('openLawyerApply').addEventListener('click',openLawyerModal);}
+      document.querySelectorAll('[data-user-view-case]').forEach(btn=>btn.addEventListener('click',()=>openCaseView(btn.dataset.userViewCase,false)));
+    }
+    function renderAdminDashboard(){
+      $('adminStatCases').textContent=data.cases.length;$('adminStatWins').textContent=data.cases.filter(c=>caseStatus(c.status)==='Won').length;$('adminStatPending').textContent=data.lawyerApps.filter(a=>a.status==='Pending').length;$('adminStatDates').textContent=data.dates.filter(d=>d.status==='Pending').length;$('adminStatUsers').textContent=data.accounts.length;
+      document.querySelectorAll('.tab-button').forEach(b=>b.classList.toggle('active',b.dataset.tab===activeAdminTab));
+      const host=$('adminTabContent');
+      if(activeAdminTab==='cases'){
+        host.innerHTML=`<div class="dashboard-head" style="align-items:center;margin-bottom:15px"><h3 style="margin:0">All case files</h3><input id="caseSearch" style="max-width:270px" placeholder="Search case number, name, type..."></div><div id="adminCasesTable"></div>`;renderAdminCasesTable();$('caseSearch').addEventListener('input',renderAdminCasesTable);
+      }else if(activeAdminTab==='applications'){
+        const apps=data.lawyerApps.slice().sort((a,b)=>b.createdAt-a.createdAt);
+        host.innerHTML=`<h3>Lawyer applications</h3><p class="muted" style="font-size:12px">Review each applicant's public lawyer name, specialty, description, in-game name, and Discord name before approving or denying.</p>${apps.length?`<div class="admin-table-wrap"><table><thead><tr><th>Lawyer name / Applicant</th><th>Requested role</th><th>Description</th><th>Game / Discord</th><th>Status</th><th>Actions</th></tr></thead><tbody>${apps.map(a=>`<tr><td><strong>${safe(a.name)}</strong><br><span class="case-meta">${safe(a.ownerEmail)}</span></td><td>${safe(a.role)}</td><td style="max-width:260px;white-space:normal">${safe(a.experience||a.description||'')}</td><td>${safe(a.gameName||'—')}<br><span class="case-meta">${safe(a.discordName||'—')}</span></td><td><span class="pill ${a.status.toLowerCase()}">${safe(a.status)}</span></td><td><div class="table-actions">${a.status==='Pending'?`<button class="button button-primary button-small" data-approve-app="${safe(a.id)}">Accept</button><button class="button button-danger button-small" data-reject-app="${safe(a.id)}">Deny</button>`:''}<button class="button button-light button-small" data-edit-app="${safe(a.id)}">Edit</button><button class="button button-danger button-small" data-delete-app="${safe(a.id)}">Delete</button></div></td></tr>`).join('')}</tbody></table></div>`:'<div class="empty">No lawyer applications have been submitted.</div>'}`;
+        host.querySelectorAll('[data-approve-app]').forEach(b=>b.addEventListener('click',()=>setApplicationStatus(b.dataset.approveApp,'Approved')));host.querySelectorAll('[data-reject-app]').forEach(b=>b.addEventListener('click',()=>setApplicationStatus(b.dataset.rejectApp,'Rejected')));host.querySelectorAll('[data-edit-app]').forEach(b=>b.addEventListener('click',()=>editApplication(b.dataset.editApp)));host.querySelectorAll('[data-delete-app]').forEach(b=>b.addEventListener('click',()=>deleteRecord('lawyerApps',b.dataset.deleteApp)));
+      }else if(activeAdminTab==='dates'){
+        const items=data.dates.slice().sort((a,b)=>(a.date+a.time).localeCompare(b.date+b.time));
+        host.innerHTML=`<h3>Court-date requests</h3>${items.length?`<div class="admin-table-wrap"><table><thead><tr><th>Case / Owner</th><th>Proceeding</th><th>Requested</th><th>Judge / Attorney</th><th>Location</th><th>Status / Public</th><th>Actions</th></tr></thead><tbody>${items.map(d=>`<tr><td><strong>${safe(d.caseNumber)}</strong><br>${safe(d.ownerName)}</td><td>${safe(d.kind)}</td><td>${dateLabel(d.date)}<br>${timeLabel(d.time)}</td><td>Judge: ${safe(d.assignedJudge||'—')}<br>Attorney: ${safe(d.assignedLawyerName||((d.assignedLawyerEmail&&approvedLawyer(d.assignedLawyerEmail))?lawyerName(d.assignedLawyerEmail):'—'))}</td><td>${safe(d.location)}</td><td><span class="pill ${d.status==='Confirmed'?'confirmed':d.status==='Rejected'?'rejected':'pending'}">${safe(d.status)}</span><br><span class="case-meta">${d.publicListed?'Public listing':'Private listing'}</span></td><td><div class="table-actions">${d.status==='Pending'?`<button class="button button-primary button-small" data-confirm-date="${safe(d.id)}">Confirm</button><button class="button button-danger button-small" data-reject-date="${safe(d.id)}">Reject</button>`:''}<button class="button button-light button-small" data-edit-date="${safe(d.id)}">Edit</button><button class="button button-danger button-small" data-delete-date="${safe(d.id)}">Delete</button></div></td></tr>`).join('')}</tbody></table></div>`:'<div class="empty">No court-date requests have been submitted.</div>'}`;
+        host.querySelectorAll('[data-confirm-date]').forEach(b=>b.addEventListener('click',()=>setDateStatus(b.dataset.confirmDate,'Confirmed')));host.querySelectorAll('[data-reject-date]').forEach(b=>b.addEventListener('click',()=>setDateStatus(b.dataset.rejectDate,'Rejected')));host.querySelectorAll('[data-edit-date]').forEach(b=>b.addEventListener('click',()=>editDate(b.dataset.editDate)));host.querySelectorAll('[data-delete-date]').forEach(b=>b.addEventListener('click',()=>deleteRecord('dates',b.dataset.deleteDate)));
+      }else if(activeAdminTab==='team'){
+        const lawyers=currentApproved();
+        host.innerHTML=`<h3>Approved lawyers &amp; case assignments</h3><p class="muted" style="font-size:12px">Review attorney availability, profile details, workload, and case outcomes. Assign attorneys from the case editor.</p>${lawyers.length?`<div class="admin-table-wrap"><table><thead><tr><th>Attorney</th><th>Specialty</th><th>Availability</th><th>Open</th><th>Completed</th><th>Wins / Losses</th><th>Action</th></tr></thead><tbody>${lawyers.map(a=>{const st=lawyerStats(a);return `<tr><td><strong>${safe(a.name)}</strong><br><span class="case-meta">${safe(a.ownerEmail)}</span></td><td>${safe(a.role)}</td><td><span class="pill ${a.availability==='Unavailable'?'rejected':a.availability==='Busy'?'pending':'approved'}">${safe(a.availability||'Available')}</span></td><td>${st.open}</td><td>${st.completed}</td><td>${st.wins} / ${st.losses}</td><td><button class="button button-light button-small" data-edit-app="${safe(a.id)}">Edit profile</button></td></tr>`}).join('')}</tbody></table></div>`:'<div class="empty">No approved lawyers yet. Approve an application to add a lawyer to the directory.</div>'}<div class="divider"></div><h3>Unassigned cases</h3>${data.cases.filter(c=>!c.assignedLawyerEmail&&!['Won','Lost'].includes(caseStatus(c.status))).length?`<div class="admin-table-wrap"><table><thead><tr><th>Case</th><th>Client</th><th>Status</th><th>Action</th></tr></thead><tbody>${data.cases.filter(c=>!c.assignedLawyerEmail&&!['Won','Lost'].includes(caseStatus(c.status))).map(c=>`<tr><td>${safe(c.caseNumber)}</td><td>${safe(c.client)}</td><td>${safe(caseStatus(c.status))}</td><td><button class="button button-primary button-small" data-assign-case="${safe(c.id)}">Assign lawyer</button></td></tr>`).join('')}</tbody></table></div>`:'<div class="empty">All active cases currently have an assigned lawyer, or there are no active cases.</div>'}`;
+        host.querySelectorAll('[data-edit-app]').forEach(b=>b.addEventListener('click',()=>editApplication(b.dataset.editApp)));host.querySelectorAll('[data-assign-case]').forEach(b=>b.addEventListener('click',()=>editCase(b.dataset.assignCase)));
+      }else if(activeAdminTab==='publicLog'){
+        const logs=(data.publicLogs||[]).slice().sort((a,b)=>b.createdAt-a.createdAt);
+        host.innerHTML=`<h3>Publish a public information log</h3><p class="muted" style="font-size:12px">Post basic, non-confidential roleplay updates such as office hours, court operations, public notices, docket announcements, or general community information. Never post private client messages, passwords, or sensitive case details.</p><form id="publicLogForm"><div class="form-grid"><div class="field"><label for="publicLogCategory">Information type</label><select id="publicLogCategory"><option>Office Update</option><option>Court Operations</option><option>Public Notice</option><option>Community Information</option><option>Public Docket Update</option></select></div><div class="field"><label for="publicLogTitle">Headline</label><input id="publicLogTitle" maxlength="100" required placeholder="Example: Court calendar updated"></div></div><div class="field"><label for="publicLogMessage">Public information</label><textarea id="publicLogMessage" maxlength="1200" required placeholder="Share a basic public-facing update..."></textarea></div><div class="form-actions"><button class="button button-dark" type="submit">Publish public update</button></div></form><div class="divider"></div><h3>Public information log</h3>${logs.length?logs.map(x=>`<article class="activity-item" style="margin-bottom:9px"><div class="dashboard-head" style="align-items:center;margin:0"><div><h4>${safe(x.title)}</h4><small>${safe(x.category)} · ${new Date(x.createdAt).toLocaleString()}</small></div><button class="button button-danger button-small" data-delete-public-log="${safe(x.id)}">Delete</button></div><p>${safe(x.message)}</p></article>`).join(''):'<div class="empty">No public information entries yet.</div>'}`;
+        $('publicLogForm').addEventListener('submit',e=>{e.preventDefault();const title=$('publicLogTitle').value.trim(),message=$('publicLogMessage').value.trim(),category=$('publicLogCategory').value;if(!title||!message)return;data.publicLogs.unshift({id:newId('PUB'),title,message,category,published:true,createdAt:Date.now(),author:currentUser?.name||'Administration'});saveData();renderAdminDashboard();renderPublicInformation();toast('Public information update published.');});
+        host.querySelectorAll('[data-delete-public-log]').forEach(b=>b.addEventListener('click',()=>{if(!confirm('Delete this public log entry?'))return;data.publicLogs=data.publicLogs.filter(x=>x.id!==b.dataset.deletePublicLog);saveData();renderAdminDashboard();renderPublicInformation();toast('Public log entry deleted.');}));
+      }else if(activeAdminTab==='announcements'){
+        const items=(data.announcements||[]).slice().sort((a,b)=>b.createdAt-a.createdAt);
+        host.innerHTML=`<h3>Publish a community announcement</h3><form id="announcementForm"><div class="field"><label for="announcementTitle">Announcement title</label><input id="announcementTitle" maxlength="100" required placeholder="Example: Court operations update"></div><div class="field"><label for="announcementMessage">Announcement message</label><textarea id="announcementMessage" maxlength="1600" required placeholder="Write the update for Southern FivePD members..."></textarea></div><div class="form-actions"><button class="button button-dark" type="submit">Publish announcement</button></div></form><div class="divider"></div><h3>Published announcements</h3>${items.length?items.map(a=>`<div class="announcement-card" style="margin-bottom:10px"><div class="dashboard-head" style="margin:0;align-items:center"><div><h3>${safe(a.title)}</h3><div class="announcement-meta">${new Date(a.createdAt).toLocaleString()} · ${safe(a.author||'Administration')}</div></div><button class="button button-danger button-small" data-delete-announcement="${safe(a.id)}">Delete</button></div><p style="margin-top:10px">${safe(a.message)}</p></div>`).join(''):'<div class="empty">No announcements published yet.</div>'}`;
+        $('announcementForm').addEventListener('submit',e=>{e.preventDefault();const title=$('announcementTitle').value.trim(),message=$('announcementMessage').value.trim();if(!title||!message)return;data.announcements.unshift({id:newId('ANN'),title,message,author:'Whitaker & Associates Admin',createdAt:Date.now()});saveData();renderAdminDashboard();renderPublicAnnouncements();toast('Announcement published to the website.');});
+        host.querySelectorAll('[data-delete-announcement]').forEach(b=>b.addEventListener('click',()=>{if(!confirm('Delete this announcement?'))return;data.announcements=data.announcements.filter(a=>a.id!==b.dataset.deleteAnnouncement);saveData();renderAdminDashboard();renderPublicAnnouncements();toast('Announcement deleted.');}));
+      }else if(activeAdminTab==='accounts'){
+        host.innerHTML=`<h3>Registered accounts</h3>${data.accounts.length?`<div class="admin-table-wrap"><table><thead><tr><th>Name</th><th>In-game / Discord</th><th>Email / account ID</th><th>Joined</th><th>Cases</th><th>Lawyer status</th></tr></thead><tbody>${data.accounts.map(a=>{const app=data.lawyerApps.find(x=>x.ownerEmail===a.email);return `<tr><td>${safe(a.name)}</td><td>${safe(a.gameName||'—')}<br><span class="case-meta">${safe(a.discordName||'—')}</span></td><td>${safe(a.email)}</td><td>${dateLabel(a.createdDate)}</td><td>${data.cases.filter(c=>c.ownerEmail===a.email).length}</td><td>${app?safe(app.status):'—'}</td></tr>`}).join('')}</tbody></table></div>`:'<div class="empty">No accounts created.</div>'}`;
+      }else if(activeAdminTab==='backup'){
+        host.innerHTML=`<h3>Data backup and restore</h3><p class="muted" style="font-size:13px">Download a JSON backup regularly. Restore a backup to this browser to recover the records included in it. Restoring replaces the current local data.</p><div class="form-actions" style="margin:18px 0"><button class="button button-dark" id="exportData">Download Backup (.json)</button><label class="button button-light" for="importData" style="cursor:pointer">Restore Backup</label><input id="importData" type="file" accept="application/json,.json" class="hidden"></div><div class="notice">Important: this backup contains account profile details, case information, court-date requests, and lawyer applications. Store it privately. It does not make data sync between visitors or devices.</div><button class="button button-danger button-small" id="clearDemoData">Delete all local portal data</button>`;
+        $('exportData').addEventListener('click',exportBackup);$('importData').addEventListener('change',importBackup);$('clearDemoData').addEventListener('click',clearAllData);
+      }
+    }
+    function renderAdminCasesTable(){
+      const host=$('adminCasesTable');if(!host)return;const query=($('caseSearch')?.value||'').toLowerCase();const cases=data.cases.filter(c=>[c.caseNumber,c.title,c.type,c.client,c.ownerName,c.ownerEmail].join(' ').toLowerCase().includes(query)).sort((a,b)=>b.createdAt-a.createdAt);
+      host.innerHTML=cases.length?`<div class="admin-table-wrap"><table><thead><tr><th>Case number</th><th>Client / Owner</th><th>Type</th><th>Submitted</th><th>Status</th><th>Actions</th></tr></thead><tbody>${cases.map(c=>`<tr><td><strong>${safe(c.caseNumber)}</strong><br><span class="case-meta">${safe(c.title||'')}</span></td><td>${safe(c.client)}<br><span class="case-meta">${safe(c.ownerName)}</span></td><td>${safe(c.type)}</td><td>${dateLabel(c.createdDate)}</td><td><span class="pill ${statusClass(c.status)}">${safe(caseStatus(c.status))}</span></td><td><div class="table-actions"><button class="button button-light button-small" data-admin-view-case="${safe(c.id)}">View</button><button class="button button-primary button-small" data-edit-case="${safe(c.id)}">Edit</button><button class="button button-danger button-small" data-delete-case="${safe(c.id)}">Delete</button></div></td></tr>`).join('')}</tbody></table></div>`:'<div class="empty">No matching case files.</div>';
+      host.querySelectorAll('[data-admin-view-case]').forEach(b=>b.addEventListener('click',()=>openCaseView(b.dataset.adminViewCase,true)));host.querySelectorAll('[data-edit-case]').forEach(b=>b.addEventListener('click',()=>editCase(b.dataset.editCase)));host.querySelectorAll('[data-delete-case]').forEach(b=>b.addEventListener('click',()=>deleteRecord('cases',b.dataset.deleteCase)));
+    }
+    function setApplicationStatus(id,status){
+      const app=data.lawyerApps.find(a=>a.id===id);if(!app)return;
+      app.status=status;app.reviewedAt=Date.now();if(!app.availability)app.availability='Available';
+      const detail=status==='Approved'?'Your lawyer application was accepted. Your lawyer name and profile description are now listed on the public website.':'Your lawyer application was denied. You may review the administrator note and submit an updated application.';
+      pushNotification(app.ownerEmail,'Lawyer application '+status.toLowerCase(),detail,'lawyer-review');
+      saveData();renderAdminDashboard();renderPublicLawyers();renderPublicInformation();toast('Lawyer application '+status.toLowerCase()+'. A website notification was created.');
+    }
+    function setDateStatus(id,status){const item=data.dates.find(d=>d.id===id);if(!item)return;item.status=status;pushNotification(item.ownerEmail,'Court-date request '+status.toLowerCase(),'Your request for '+dateLabel(item.date)+' was '+status.toLowerCase()+'.'+(item.adminNote?' Admin note: '+item.adminNote:''),'court-date');saveData();renderAdminDashboard();renderPublicInformation();if(currentUser&&currentUser.email===item.ownerEmail)renderUserDashboard();toast('Court-date request '+status.toLowerCase()+'.');}
+    function deleteRecord(collection,id){if(!confirm('Delete this record permanently from this browser?'))return;data[collection]=data[collection].filter(x=>x.id!==id);saveData();renderAdminDashboard();toast('Record deleted.');}
+    function editCase(id){const c=data.cases.find(x=>x.id===id);if(!c)return;const status=caseStatus(c.status);$('editRecordId').value=id;$('editRecordType').value='case';$('editModalTitle').textContent='Edit case '+c.caseNumber;$('editModalDesc').textContent='Update case progress, attorney assignment, and internal notes. Only manually published public log entries appear on the public information page.';const lawyers=currentApproved();$('editFields').innerHTML=`<div class="field"><label for="editCaseTitle">Case title</label><input id="editCaseTitle" maxlength="100" value="${safe(c.title||'')}"></div><div class="form-grid"><div class="field"><label for="editCaseStatus">Case status</label><select id="editCaseStatus">${CASE_STATUSES.map(v=>`<option ${status===v?'selected':''}>${v}</option>`).join('')}</select></div><div class="field"><label for="editCaseClient">Client / RP name</label><input id="editCaseClient" maxlength="80" value="${safe(c.client)}"></div></div><div class="form-grid"><div class="field"><label for="editAssignedLawyer">Assigned lawyer</label><select id="editAssignedLawyer"><option value="">Unassigned</option>${lawyers.map(a=>`<option value="${safe(a.ownerEmail)}" ${c.assignedLawyerEmail===a.ownerEmail?'selected':''}>${safe(a.name)} — ${safe(a.role)}</option>`).join('')}</select></div><div class="field"><label for="editJudge">Assigned judge (optional)</label><input id="editJudge" maxlength="80" value="${safe(c.assignedJudge||'')}" placeholder="Judge name"></div></div><div class="field"><label for="editCaseSummary">Private case summary</label><textarea id="editCaseSummary" maxlength="3000">${safe(c.summary)}</textarea></div><div class="field"><label for="editCaseNote">Internal administrator notes</label><textarea id="editCaseNote" maxlength="1500">${safe(c.adminNote||'')}</textarea></div>`;showModal('editModal');}
+    function editDate(id){const d=data.dates.find(x=>x.id===id);if(!d)return;$('editRecordId').value=id;$('editRecordType').value='date';$('editModalTitle').textContent='Edit court hearing';$('editModalDesc').textContent='Set the confirmed hearing details, judge, assigned attorney, and whether this basic listing should appear on the public calendar.';const lawyers=currentApproved();$('editFields').innerHTML=`<div class="form-grid"><div class="field"><label for="editDate">Date</label><input id="editDate" type="date" value="${safe(d.date)}" required></div><div class="field"><label for="editTime">Time</label><input id="editTime" type="time" value="${safe(d.time)}" required></div></div><div class="field"><label for="editLocation">Location / courtroom</label><input id="editLocation" maxlength="120" value="${safe(d.location)}"></div><div class="form-grid"><div class="field"><label for="editDateStatus">Status</label><select id="editDateStatus"><option ${d.status==='Pending'?'selected':''}>Pending</option><option ${d.status==='Confirmed'?'selected':''}>Confirmed</option><option ${d.status==='Rejected'?'selected':''}>Rejected</option></select></div><div class="field"><label for="editDateKind">Proceeding</label><input id="editDateKind" maxlength="80" value="${safe(d.kind)}"></div></div><div class="form-grid"><div class="field"><label for="editJudge">Assigned judge</label><input id="editJudge" maxlength="80" value="${safe(d.assignedJudge||'')}" placeholder="Judge name"></div><div class="field"><label for="editDateLawyer">Assigned attorney</label><select id="editDateLawyer"><option value="">Not assigned</option>${lawyers.map(a=>`<option value="${safe(a.ownerEmail)}" ${d.assignedLawyerEmail===a.ownerEmail?'selected':''}>${safe(a.name)}</option>`).join('')}</select></div></div><label style="display:flex;align-items:center;gap:9px;margin:6px 0 14px"><input id="editPublicListed" type="checkbox" style="width:auto" ${d.publicListed?'checked':''}> List this confirmed hearing on the public court calendar</label><div class="field"><label for="editDateNote">Private administrator note</label><textarea id="editDateNote" maxlength="1200">${safe(d.adminNote||'')}</textarea></div>`;showModal('editModal');}
+    function editApplication(id){const a=data.lawyerApps.find(x=>x.id===id);if(!a)return;$('editRecordId').value=id;$('editRecordType').value='application';$('editModalTitle').textContent='Edit lawyer profile / application';$('editModalDesc').textContent='Update the public lawyer name, specialty, description, photo, availability, review status, and applicant note.';$('editFields').innerHTML=`<div class="field"><label for="editAppName">Public lawyer name</label><input id="editAppName" maxlength="80" value="${safe(a.name)}"></div><div class="field"><label for="editAppRole">Legal specialty</label><select id="editAppRole">${['Defense Lawyer','Criminal Justice Lawyer','Civil Rights Lawyer','Personal Injury Lawyer','General Practice Lawyer'].map(v=>`<option ${a.role===v?'selected':''}>${v}</option>`).join('')}</select></div><div class="field"><label for="editAppAvatar">Profile photo URL (HTTPS)</label><input id="editAppAvatar" type="url" maxlength="500" value="${safe(a.avatarUrl||'')}"></div><div class="form-grid"><div class="field"><label for="editAppAvailability">Availability</label><select id="editAppAvailability">${['Available','Busy','Unavailable'].map(v=>`<option ${((a.availability||'Available')===v)?'selected':''}>${v}</option>`).join('')}</select></div><div class="field"><label for="editAppStatus">Application status</label><select id="editAppStatus">${['Pending','Approved','Rejected'].map(v=>`<option ${a.status===v?'selected':''}>${v}</option>`).join('')}</select></div></div><div class="field"><label for="editAppExperience">Public description</label><textarea id="editAppExperience" maxlength="1800">${safe(a.experience||'')}</textarea></div><div class="field"><label for="editAppNote">Administrator note (visible to applicant)</label><textarea id="editAppNote" maxlength="1200">${safe(a.adminNote||'')}</textarea></div>`;showModal('editModal');}
+    function renderCaseVerification(item){
+      const host=$('verifyCaseResult');
+      if(!item){host.classList.remove('hidden');host.innerHTML='<div class="notice"><strong>No matching public record found.</strong><br>Check the reference number. This lookup can only search records available in this browser.</div>';return;}
+      const status=caseStatus(item.status);
+      host.classList.remove('hidden');
+      host.innerHTML=`<div class="verification-result"><h3>Case reference verified</h3><p style="margin:0;color:#647083;font-size:12px">A matching roleplay case record exists in this portal.</p><div class="verification-grid"><div class="verification-cell"><span>Reference</span><strong>${safe(item.caseNumber)}</strong></div><div class="verification-cell"><span>Current status</span><strong>${safe(status)}</strong></div><div class="verification-cell"><span>Case category</span><strong>${safe(item.type||'Not listed')}</strong></div><div class="verification-cell"><span>Date filed</span><strong>${safe(dateLabel(item.createdDate))}</strong></div></div><p class="smallprint" style="margin-bottom:0">This confirms only the record present in this browser. It does not disclose confidential case details or establish any real-world legal status.</p></div>`;
+    }
+    function printOutcomeCertificate(id){
+      const c=data.cases.find(x=>x.id===id);if(!c||!['Won','Lost'].includes(caseStatus(c.status))){toast('A court outcome certificate is available after a case is marked Won or Lost.');return;}
+      const lawyer=c.assignedLawyerEmail?lawyerName(c.assignedLawyerEmail):'Not assigned';
+      const printWindow=window.open('','_blank');
+      if(!printWindow){toast('Allow pop-ups to print the court outcome certificate.');return;}
+      const outcome=caseStatus(c.status);
+      printWindow.document.open();
+      printWindow.document.write(`<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Roleplay Court Outcome Certificate - ${safe(c.caseNumber)}</title><style>body{font-family:Georgia,serif;color:#18263a;background:#f5f2eb;margin:0;padding:40px}.certificate{max-width:850px;margin:auto;background:#fff;border:8px double #b99a61;padding:54px 60px;text-align:center;min-height:650px;box-sizing:border-box}.seal{width:82px;height:82px;border:2px solid #b99a61;border-radius:50%;display:grid;place-items:center;margin:0 auto 24px;font-size:42px;color:#9a783e}.eyebrow{text-transform:uppercase;letter-spacing:4px;font:11px Arial,sans-serif;color:#94743d}.title{font-size:36px;margin:15px 0 10px}.sub{font:14px Arial,sans-serif;color:#667184}.name{font-size:28px;margin:34px 0 18px;border-bottom:1px solid #d8c9a9;display:inline-block;padding:0 20px 10px}.outcome{font-size:22px;color:${outcome==='Won'?'#28684c':'#984747'};font-weight:bold;margin:24px}.details{font:13px Arial,sans-serif;line-height:2;color:#536071;margin:25px auto;max-width:600px}.foot{margin-top:56px;display:flex;justify-content:space-between;gap:25px;font:11px Arial,sans-serif;color:#566174}.foot span{border-top:1px solid #b8aa8e;padding-top:8px;min-width:180px}.note{font:10px Arial,sans-serif;color:#8a8f98;margin-top:32px}@media print{body{background:#fff;padding:0}.certificate{max-width:none;min-height:100vh;border-width:8px}} </style></head><body><main class="certificate"><div class="seal">§</div><div class="eyebrow">Whitaker &amp; Associates Law Group</div><h1 class="title">Court Outcome Certificate</h1><p class="sub">Southern FivePD · Roleplay Court Record</p><p style="margin-top:35px">This certificate records the roleplay disposition of</p><div class="name">${safe(c.client||c.ownerName||'Roleplay Client')}</div><div class="outcome">${safe(outcome==='Won'?'CASE WON':'CASE LOST')}</div><div class="details"><strong>Case Reference:</strong> ${safe(c.caseNumber)}<br><strong>Case Type:</strong> ${safe(c.type)}<br><strong>Assigned Attorney:</strong> ${safe(lawyer)}<br><strong>Assigned Judge:</strong> ${safe(c.assignedJudge||'Not recorded')}<br><strong>Record Date:</strong> ${safe(dateLabel(c.updatedAt?new Date(c.updatedAt).toISOString().slice(0,10):c.createdDate))}</div><div class="foot"><span>Whitaker &amp; Associates Administration</span><span>Southern FivePD Roleplay Record</span></div><p class="note">FICTIONAL ROLEPLAY DOCUMENT — NOT A REAL COURT ORDER OR LEGAL CERTIFICATE</p></main><script>window.addEventListener('load',()=>window.print());<\/script></body></html>`);
+      printWindow.document.close();
+    }
+
+    function openCaseView(id,isAdmin){
+      const c=data.cases.find(x=>x.id===id);if(!c)return;
+      const authorized=canAccessCaseMessages(c),messages=(data.messages||[]).filter(m=>m.caseId===id).sort((a,b)=>a.createdAt-b.createdAt);
+      activeCaseViewId=id;$('viewCaseTitle').textContent=c.caseNumber;$('viewCaseSubtitle').textContent=c.title||c.type;
+      const messageBlock=authorized?`<div class="divider"></div><h3 style="font-size:19px">Private case messages</h3><p class="panel-desc">Only this case's client, assigned lawyer, and administrators can see these messages.</p><div id="caseMessageThread" class="message-list">${messages.length?messages.map(m=>`<div class="message-bubble ${m.fromEmail===currentUser?.email?'mine':''}"><strong>${safe(m.fromName)} · ${m.fromRole==='lawyer'?'Attorney':'Client'}</strong><p>${safe(m.message)}</p><small>${new Date(m.createdAt).toLocaleString()}</small></div>`).join(''):'<div class="empty">No messages yet. Start the conversation below.</div>'}</div><form id="caseMessageForm" class="message-compose"><div class="field"><label for="caseMessageText">Send a private message</label><textarea id="caseMessageText" required maxlength="1500" placeholder="Write a message about this roleplay case..."></textarea></div><button class="button button-dark" type="submit">Send message</button></form>`:'';
+      $('viewCaseContent').innerHTML=`<div class="form-grid"><div><div class="case-meta">CASE TYPE</div><strong>${safe(c.type)}</strong></div><div><div class="case-meta">STATUS</div><span class="pill ${statusClass(c.status)}">${safe(caseStatus(c.status))}</span></div><div><div class="case-meta">CLIENT</div><strong>${safe(c.client)}</strong></div><div><div class="case-meta">OTHER PARTY</div><strong>${safe(c.otherParty||'Not listed')}</strong></div><div><div class="case-meta">ASSIGNED LAWYER</div><strong>${safe(c.assignedLawyerEmail?lawyerName(c.assignedLawyerEmail):'Not assigned')}</strong></div><div><div class="case-meta">ASSIGNED JUDGE</div><strong>${safe(c.assignedJudge||'Not assigned')}</strong></div><div><div class="case-meta">IN-GAME NAME</div><strong>${safe(c.gameName||'Not provided')}</strong></div><div><div class="case-meta">DISCORD NAME</div><strong>${safe(c.discordName||'Not provided')}</strong></div><div><div class="case-meta">SUBMITTED</div><strong>${dateLabel(c.createdDate)}</strong></div><div><div class="case-meta">PREFERRED COURT DATE</div><strong>${dateLabel(c.preferredDate)}</strong></div></div><div class="divider"></div><div class="case-meta">CASE SUMMARY</div><p style="white-space:pre-wrap;font-size:13px">${safe(c.summary)}</p>${['Won','Lost'].includes(caseStatus(c.status))?`<div class="form-actions" style="margin:14px 0"><button class="button button-primary" id="printOutcomeCertificate" type="button">Print Court Outcome Certificate</button></div>`:''}${isAdmin?`<div class="notice"><strong>Owner:</strong> ${safe(c.ownerName)} (${safe(c.ownerEmail)})<br><strong>Admin notes:</strong> ${safe(c.adminNote||'None')}</div>`:''}${messageBlock}`;
+      showModal('viewCaseModal');
+      const printButton=$('printOutcomeCertificate');if(printButton)printButton.addEventListener('click',()=>printOutcomeCertificate(id));
+      const form=$('caseMessageForm');if(form)form.addEventListener('submit',e=>{e.preventDefault();const message=$('caseMessageText').value.trim();if(!message||!canAccessCaseMessages(c))return;const role=currentUser.email===c.assignedLawyerEmail?'lawyer':'client';data.messages.push({id:newId('MSG'),caseId:id,fromEmail:currentUser.email,fromName:role==='lawyer'?(approvedLawyer(currentUser.email)?.name||currentUser.name):currentUser.name,fromRole:role,message,createdAt:Date.now()});const recipient=role==='lawyer'?c.ownerEmail:c.assignedLawyerEmail;if(recipient)pushNotification(recipient,'New private case message',`A new message was added to ${c.caseNumber}. Sign in to view the case conversation.`,'case-message');saveData();openCaseView(id,isAdmin);toast('Private case message sent.');});
+    }
+    function openNewDate(){const cases=myCases();if(!cases.length){toast('Submit a case before requesting a court date.');return;}$('dateCase').innerHTML=cases.map(c=>`<option value="${safe(c.id)}">${safe(c.caseNumber)} — ${safe(c.type)}</option>`).join('');$('dateWanted').min=todayISO();showModal('dateModal');}
+    function exportBackup(){const blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='whitaker-associates-backup-'+todayISO()+'.json';document.body.appendChild(a);a.click();a.remove();URL.revokeObjectURL(url);toast('Backup downloaded. Keep it private.');}
+    function importBackup(event){const file=event.target.files?.[0];if(!file)return;const reader=new FileReader();reader.onload=()=>{try{const parsed=JSON.parse(reader.result);if(!parsed||!Array.isArray(parsed.accounts)||!Array.isArray(parsed.cases)||!Array.isArray(parsed.dates)||!Array.isArray(parsed.lawyerApps))throw new Error('This file does not look like a portal backup.');if(!confirm('This replaces all portal records currently saved in this browser. Continue?'))return;data={...blankData(),...parsed};if(!saveData())return;renderAdminDashboard();toast('Backup restored.');}catch(err){alert('Could not restore backup: '+err.message);}finally{event.target.value='';}};reader.readAsText(file);}
+    function clearAllData(){if(!confirm('Delete EVERY account, case, court date, and lawyer application saved in this browser? This cannot be undone unless you have a backup.'))return;data=blankData();saveData();currentUser=null;clearSession();showPublic();toast('Local portal data cleared.');}
+
+    $('lawyerAvailability').addEventListener('change',()=>{const app=myApplication();if(!app||app.status!=='Approved')return;app.availability=$('lawyerAvailability').value;saveData();renderPublicLawyers();toast('Your public availability was updated.');});
+    $('signupForm').addEventListener('submit',async e=>{e.preventDefault();const name=$('signupName').value.trim(),email=$('signupEmail').value.trim().toLowerCase(),gameName=$('signupGameName').value.trim(),discordName=$('signupDiscord').value.trim(),password=$('signupPassword').value;if(password.length<8){toast('Password must be at least 8 characters.');return;}if(!gameName||!discordName){toast('Enter your in-game name and Discord name.');return;}if(getAccount(email)){toast('An account with that email already exists.');return;}try{const secret=await hashPassword(password);const account={id:newId('USR'),name,email,gameName,discordName,passwordHash:secret.hash,passwordSalt:secret.salt,createdAt:Date.now(),createdDate:todayISO()};data.accounts.push(account);if(!saveData())return;currentUser={id:account.id,name:account.name,email:account.email,gameName,discordName};persistSession();$('signupForm').reset();showUserDashboard();toast('Your account has been created.');}catch(err){toast(err.message||'Could not create account.');}});
+    $('loginForm').addEventListener('submit',async e=>{e.preventDefault();const email=$('loginEmail').value.trim().toLowerCase(),password=$('loginPassword').value,gameName=$('loginGameName').value.trim(),discordName=$('loginDiscordName').value.trim(),account=getAccount(email);if(!account){toast('Account not found. Check your email or account ID.');return;}if(!gameName||!discordName){toast('Enter your in-game name and Discord name to sign in.');return;}try{const match=await passwordMatches(password,{salt:account.passwordSalt,hash:account.passwordHash});if(!match){toast('Incorrect password.');return;}account.gameName=gameName;account.discordName=discordName;if(!saveData())return;currentUser={id:account.id,name:account.name,email:account.email,gameName,discordName};persistSession();$('loginForm').reset();showUserDashboard();toast('Signed in successfully.');}catch(err){toast(err.message||'Could not sign in.');}});
+    $('showLogin').addEventListener('click',()=>showLoginMode(true));$('showSignup').addEventListener('click',()=>showLoginMode(false));
+    $('navLogin').addEventListener('click',()=>{showPublic();showLoginMode(true);document.querySelector('#portal').scrollIntoView({behavior:'smooth'});});
+    $('navDashboard').addEventListener('click',()=>sessionRole==='admin'?showAdminDashboard():showUserDashboard());
+    function scrollToPublic(id){showPublic();requestAnimationFrame(()=>document.getElementById(id)?.scrollIntoView({behavior:'smooth',block:'start'}));}
+    function routeToUserTab(tab){
+      if(!currentUser){scrollToPublic('portal');showLoginMode(true);toast('Sign in to access your personal workspace.');return;}
+      if(sessionRole==='admin'&&tab==='admin'){showAdminDashboard();return;}
+      showUserDashboard();setUserTab(tab);
+    }
+    applyTheme(document.documentElement.dataset.theme||'light');
+    $('themeToggle').addEventListener('click',()=>applyTheme(document.documentElement.dataset.theme==='dark'?'light':'dark',true));
+    $('navHome').addEventListener('click',()=>scrollToPublic('home'));
+    $('navLawyers').addEventListener('click',e=>{e.preventDefault();scrollToPublic('lawyers');});
+    $('navPublicLog').addEventListener('click',e=>{e.preventDefault();scrollToPublic('public-information');});
+    $('navMyPortal').addEventListener('click',()=>{if(currentUser){showUserDashboard();setUserTab('overview');}else{scrollToPublic('portal');showLoginMode(true);}});
+    $('navMyCases').addEventListener('click',()=>routeToUserTab('cases'));
+    $('navCourt').addEventListener('click',()=>routeToUserTab('dates'));
+    $('navApply').addEventListener('click',()=>{if(!currentUser){scrollToPublic('portal');showLoginMode(false);toast('Create an account or sign in before applying.');return;}showUserDashboard();setUserTab('lawyer');openLawyerModal();});
+    $('navMessages').addEventListener('click',()=>routeToUserTab('messages'));
+    $('navNotifications').addEventListener('click',()=>routeToUserTab('notifications'));
+    $('navVerification').addEventListener('click',()=>scrollToPublic('case-verification'));
+    $('navAdmin').addEventListener('click',()=>sessionRole==='admin'&&currentUser?showAdminDashboard():showModal('adminLoginModal'));
+    $('openLawyerDirectory').addEventListener('click',()=>scrollToPublic('lawyers'));
+    $('verifyCaseForm').addEventListener('submit',e=>{e.preventDefault();const reference=$('verifyCaseNumber').value.trim().toUpperCase();const item=data.cases.find(c=>(c.caseNumber||'').toUpperCase()===reference);renderCaseVerification(item);});
+    $('navLogout').addEventListener('click',()=>{currentUser=null;clearSession();showPublic();toast('You have signed out.');});$('logoutDash').addEventListener('click',()=>{currentUser=null;clearSession();showPublic();toast('You have signed out.');});$('backToSite').addEventListener('click',showPublic);$('adminBack').addEventListener('click',showPublic);$('adminExit').addEventListener('click',()=>{currentUser=null;clearSession();showPublic();toast('Administrator session ended.');});
+    function openCaseModal(){if(currentUser){$('caseGameName').value=currentUser.gameName||'';$('caseDiscordName').value=currentUser.discordName||'';}showModal('caseModal');}
+    function openLawyerModal(){if(currentUser){$('lawyerPublicName').value=currentUser.gameName||currentUser.name||'';}showModal('lawyerModal');}
+    $('openNewCase').addEventListener('click',openCaseModal);$('openNewCase2').addEventListener('click',openCaseModal);$('openNewDate').addEventListener('click',openNewDate);$('openLawyerApply')?.addEventListener('click',openLawyerModal);$('applyInfo').addEventListener('click',e=>{e.preventDefault();if(!currentUser){showLoginMode(false);toast('Create an account or sign in to apply.');}else openLawyerModal();});
+    $('caseForm').addEventListener('submit',async e=>{e.preventDefault();if(!currentUser){toast('Please sign in first.');return;}const pass=$('casePass').value,confirmPass=$('casePassConfirm').value,gameName=$('caseGameName').value.trim(),discordName=$('caseDiscordName').value.trim();if(!gameName||!discordName){toast('Enter your in-game name and Discord name for this case.');return;}if(pass.length<8){toast('Case password must be at least 8 characters.');return;}if(pass!==confirmPass){toast('The case passwords do not match.');return;}try{const secret=await hashPassword(pass);const number='WA-'+new Date().getFullYear()+'-'+Math.floor(10000+Math.random()*90000);const client=$('caseClient').value.trim(),type=$('caseType').value;const item={id:newId('CASE'),caseNumber:number,title:type+' — '+client,type,client,otherParty:$('caseOther').value.trim(),gameName,discordName,summary:$('caseSummary').value.trim(),preferredDate:$('casePreferredDate').value,casePasswordHash:secret.hash,casePasswordSalt:secret.salt,ownerEmail:currentUser.email,ownerName:currentUser.name,status:'Pending',assignedLawyerEmail:'',assignedJudge:'',createdAt:Date.now(),updatedAt:Date.now(),createdDate:todayISO(),adminNote:''};data.cases.push(item);if(!saveData())return;$('caseForm').reset();closeModal('caseModal');renderUserDashboard();toast('Case submitted. Your case number is '+number+'. Save it with your case password.');}catch(err){toast(err.message||'Could not create case.');}});
+    $('vaultForm').addEventListener('submit',async e=>{e.preventDefault();const caseId=$('vaultCaseId').value.trim().toUpperCase(),password=$('vaultPassword').value;const item=data.cases.find(c=>c.caseNumber.toUpperCase()===caseId);if(!item){toast('Case number not found in this browser.');return;}try{if(!await passwordMatches(password,{salt:item.casePasswordSalt,hash:item.casePasswordHash})){toast('Incorrect case password.');return;}$('vaultResult').classList.remove('hidden');$('vaultResult').innerHTML=`<div class="notice"><strong>Case unlocked: ${safe(item.caseNumber)}</strong><br>${safe(item.type)} · ${safe(item.client)}<br>Status: ${safe(item.status)}<br><button class="link-button" id="vaultOpenDetails" type="button">View full case details</button></div>`;$('vaultOpenDetails').addEventListener('click',()=>openCaseView(item.id,false));$('vaultPassword').value='';}catch(err){toast(err.message||'Could not unlock case.');}});
+    $('dateForm').addEventListener('submit',e=>{e.preventDefault();if(!currentUser)return;const c=data.cases.find(x=>x.id===$('dateCase').value);if(!c){toast('Choose a valid case.');return;}const item={id:newId('DATE'),caseId:c.id,caseNumber:c.caseNumber,ownerEmail:currentUser.email,ownerName:currentUser.name,kind:$('dateKind').value,date:$('dateWanted').value,time:$('dateTime').value,location:$('dateLocation').value.trim(),notes:$('dateNotes').value.trim(),status:'Pending',assignedJudge:'',assignedLawyerEmail:'',assignedLawyerName:'',publicListed:false,createdAt:Date.now(),adminNote:''};data.dates.push(item);saveData();$('dateForm').reset();closeModal('dateModal');renderUserDashboard();toast('Court-date request submitted for review.');});
+    $('lawyerForm').addEventListener('submit',e=>{e.preventDefault();if(!currentUser)return;const existing=myApplication();if(existing&&existing.status!=='Rejected'){toast('You already have an application under review or approved.');return;}const publicName=$('lawyerPublicName').value.trim(),description=$('lawyerExperience').value.trim();if(!publicName||!description){toast('Add your public lawyer name and a description.');return;}const item={id:newId('LAW'),ownerEmail:currentUser.email,accountName:currentUser.name,name:publicName,gameName:currentUser.gameName||'',discordName:currentUser.discordName||'',role:$('lawyerType').value,experience:description,description,avatarUrl:safeImageUrl($('lawyerAvatar').value.trim()),availability:'Available',status:'Pending',createdAt:Date.now(),createdDate:todayISO(),adminNote:''};data.lawyerApps=data.lawyerApps.filter(a=>a.ownerEmail!==currentUser.email);data.lawyerApps.push(item);saveData();$('lawyerForm').reset();closeModal('lawyerModal');renderUserDashboard();toast('Lawyer application sent for administrator review. You will receive a website notification when it is accepted or denied.');});
+    $('adminLoginForm').addEventListener('submit',async e=>{e.preventDefault();const email=$('adminEmail').value.trim().toLowerCase(),password=$('adminPassword').value,code=$('adminCode').value,account=getAccount(email);if(code!==ADMIN_CODE){toast('Invalid administrator access code.');return;}if(!account){toast('No registered account was found for that email in this browser. Create an account first.');return;}try{const valid=await passwordMatches(password,{salt:account.passwordSalt,hash:account.passwordHash});if(!valid){toast('The account email or password is incorrect.');return;}currentUser={id:account.id,name:account.name,email:account.email,gameName:account.gameName||'',discordName:account.discordName||''};persistSession('admin');$('adminLoginForm').reset();closeModal('adminLoginModal');showAdminDashboard();toast('Administrator identity verified.');}catch(err){toast(err.message||'Administrator sign-in failed.');}});
+    document.querySelectorAll('.tab-button').forEach(b=>b.addEventListener('click',()=>{activeAdminTab=b.dataset.tab;renderAdminDashboard();}));
+    document.querySelectorAll('[data-user-tab]').forEach(b=>b.addEventListener('click',()=>setUserTab(b.dataset.userTab)));
+    $('editForm').addEventListener('submit',e=>{
+      e.preventDefault();const id=$('editRecordId').value,type=$('editRecordType').value;
+      if(type==='case'){
+        const c=data.cases.find(x=>x.id===id);if(c){const prior=caseStatus(c.status),oldLawyer=c.assignedLawyerEmail;c.title=$('editCaseTitle').value.trim();c.status=$('editCaseStatus').value;c.client=$('editCaseClient').value.trim();c.summary=$('editCaseSummary').value.trim();c.adminNote=$('editCaseNote').value.trim();c.assignedLawyerEmail=$('editAssignedLawyer').value;c.assignedJudge=$('editJudge').value.trim();c.updatedAt=Date.now();if(oldLawyer!==c.assignedLawyerEmail&&c.assignedLawyerEmail){pushNotification(c.assignedLawyerEmail,'New case assigned',`You have been assigned to case ${c.caseNumber}. Open your Lawyer Desk to review it.`,'case-assignment');}if(prior!==caseStatus(c.status))pushNotification(c.ownerEmail,'Case status updated',`Your case ${c.caseNumber} is now ${caseStatus(c.status)}.`,'case-status');}
+      }else if(type==='date'){
+        const d=data.dates.find(x=>x.id===id);if(d){const prior=d.status,priorAttorney=d.assignedLawyerEmail;d.date=$('editDate').value;d.time=$('editTime').value;d.location=$('editLocation').value.trim();d.status=$('editDateStatus').value;d.kind=$('editDateKind').value.trim();d.assignedJudge=$('editJudge').value.trim();d.assignedLawyerEmail=$('editDateLawyer').value;d.assignedLawyerName=d.assignedLawyerEmail?lawyerName(d.assignedLawyerEmail):'';d.publicListed=$('editPublicListed').checked;d.adminNote=$('editDateNote').value.trim();if(d.assignedLawyerEmail&&priorAttorney!==d.assignedLawyerEmail)pushNotification(d.assignedLawyerEmail,'Court hearing assigned',`You have been assigned to the ${d.kind} for ${d.caseNumber} on ${dateLabel(d.date)} at ${timeLabel(d.time)}.`,'court-assignment');if(prior!==d.status||d.status==='Confirmed')pushNotification(d.ownerEmail,'Court hearing updated',`Your ${d.kind} for ${d.caseNumber} is ${d.status.toLowerCase()} for ${dateLabel(d.date)} at ${timeLabel(d.time)}. Judge: ${d.assignedJudge||'To be announced'}. Attorney: ${d.assignedLawyerName||'To be assigned'}.`,'court-date');}
+      }else if(type==='application'){
+        const a=data.lawyerApps.find(x=>x.id===id);if(a){const prior=a.status;a.name=$('editAppName').value.trim();a.role=$('editAppRole').value;a.status=$('editAppStatus').value;a.experience=$('editAppExperience').value.trim();a.description=a.experience;a.avatarUrl=safeImageUrl($('editAppAvatar').value.trim());a.availability=$('editAppAvailability').value;a.adminNote=$('editAppNote').value.trim();if(prior!==a.status&&(a.status==='Approved'||a.status==='Rejected')){pushNotification(a.ownerEmail,'Lawyer application '+a.status.toLowerCase(),a.status==='Approved'?'Your lawyer application was accepted and your public lawyer profile is now active.':'Your lawyer application was denied. '+(a.adminNote||'You may submit an updated application.'),'lawyer-review');}}
+      }
+      saveData();closeModal('editModal');renderAdminDashboard();renderPublicLawyers();renderPublicInformation();if(currentUser&&!adminMode)renderUserDashboard();toast('Changes saved.');
+    });
+    document.querySelectorAll('[data-close]').forEach(b=>b.addEventListener('click',()=>closeModal(b.dataset.close)));
+    document.querySelectorAll('.modal-backdrop').forEach(backdrop=>backdrop.addEventListener('click',e=>{if(e.target===backdrop){backdrop.classList.add('hidden');if(backdrop.id==='viewCaseModal')activeCaseViewId=null;}}));
+    document.addEventListener('keydown',e=>{if(e.key==='Escape'){document.querySelectorAll('.modal-backdrop').forEach(m=>m.classList.add('hidden'));activeCaseViewId=null;}});
+    // Hidden admin entry: press Alt + Shift + A, then enter the administrator code.
+    document.addEventListener('keydown',e=>{if(e.altKey&&e.shiftKey&&e.key.toLowerCase()==='a'){e.preventDefault();showModal('adminLoginModal');}});
+    // Footer title can also open the admin sign-in prompt on click.
+    document.querySelector('.footer-brand').style.cursor='pointer';document.querySelector('.footer-brand').title='Administrator sign-in';document.querySelector('.footer-brand').addEventListener('click',()=>showModal('adminLoginModal'));
+
+    // Authentication is tab-scoped: refreshes in this tab remain signed in, but a new tab or closed session does not inherit the login.
+    function persistSession(role='user'){
+      try{
+        if(!currentUser){sessionStorage.removeItem(STORAGE_KEY+'_session');return;}
+        sessionRole=role;
+        sessionStorage.setItem(STORAGE_KEY+'_session',JSON.stringify({email:currentUser.email,role}));
+      }catch(_e){toast('This browser could not save the current tab session.');}
+    }
+    function clearSession(){try{sessionStorage.removeItem(STORAGE_KEY+'_session');localStorage.removeItem(STORAGE_KEY+'_session');}catch(_e){}}
+    function restoreSession(){
+      try{
+        // Remove the older persistent-login key used by the previous build.
+        localStorage.removeItem(STORAGE_KEY+'_session');
+        const saved=JSON.parse(sessionStorage.getItem(STORAGE_KEY+'_session')||'null');
+        if(saved&&saved.email){
+          const account=getAccount(saved.email);
+          if(account){currentUser={id:account.id,name:account.name,email:account.email,gameName:account.gameName||'',discordName:account.discordName||''};sessionRole=saved.role==='admin'?'admin':'user';}
+          else sessionStorage.removeItem(STORAGE_KEY+'_session');
+        }
+      }catch(_e){currentUser=null;sessionRole='user';}
+    }
+    $('adminAccessLink').addEventListener('click',e=>{e.preventDefault();showModal('adminLoginModal');});
+    restoreSession();
+    if(currentUser){if(sessionRole==='admin')showAdminDashboard();else showUserDashboard();}else showPublic();
+  })();
+  </script>
+</body>
+</html>
